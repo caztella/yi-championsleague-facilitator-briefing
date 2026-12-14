@@ -4,7 +4,11 @@ const offline=location.protocol==='file:',storeKey='yi-cl-v3',fresh=()=>({i:0,se
 let s,volatile=false,busy=false
 try{s=JSON.parse(localStorage.getItem(storeKey))}catch{}
 s ||=fresh()
-function save(){try{localStorage.setItem(storeKey,JSON.stringify(s))}catch{volatile=true}}
+let lastSave=0,saveTimer
+function saveNow(){lastSave=Date.now();clearTimeout(saveTimer);try{localStorage.setItem(storeKey,JSON.stringify(s))}catch{volatile=true}}
+function save(){const wait=60000-(Date.now()-lastSave);if(wait<=0)return saveNow();clearTimeout(saveTimer);saveTimer=setTimeout(saveNow,wait)}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)saveNow()})
+window.addEventListener('beforeunload',saveNow)
 pages.forEach((p,i)=>p.i=i)
 const group=m=>pages.filter(p=>p.m===m),questions=pages.filter(p=>p.q),safety=group(4).filter(p=>p.q),ok=p=>s.answers[p.id]===p.c,done=p=>p.q?p.id in s.answers:!!s.seen[p.i],complete=m=>group(m).every(done)&&(m!==4||safety.every(ok)),required=()=>pages.filter(p=>p.m!==7||s.lead),missing=()=>required().find(p=>!done(p)),wrong=()=>required().filter(p=>p.q&&!ok(p))
 const btn=(label,fn,cls='row')=>'<button class="'+cls+'" onclick="'+fn+'">'+label+'</button>',next=(label,fn)=>btn(label+' &nbsp; →',fn,'primary'),back=fn=>btn('← Back',fn,'quiet'),tag=t=>'<div class="tag">'+t+'</div>',head=t=>'<h1>'+t+'</h1>',jump=i=>'openPage('+i+')',pic=(id,h)=>'<figure><button onclick="expandPic('+id+')" aria-label="Enlarge '+esc(h)+'"><img src="'+pics[id]+'" alt="'+esc(h)+'"'+(id===16?' style="transform:rotate(-90deg)"':'')+'></button><small>Tap to enlarge</small></figure>'
@@ -199,7 +203,7 @@ function render(){
  if(mode==='identity')return draw(tag('Last step')+head('Record your result')+'<form id="who" onsubmit="submitResult(event)"><label>Full name<input name="person" autocomplete="name" required maxlength="120" pattern=".*\\S.*" value="'+esc(s.name)+'"></label><label>Phone or email (optional)<input name="contact" maxlength="160" value="'+esc(s.contact)+'"></label><p>'+(offline?'Offline preview. This result stays on this device.':'Youth Inspired will receive your name, contact details, answers, score and time taken.')+'</p><p id="err" role="alert"></p></form>',back(jump(s.i))+next('View result',"$('who').requestSubmit()"))
  if(mode==='results'){
  let r=s.result
- return draw(tag(offline?'Offline preview · Local result':'Youth Inspired Consulting')+head(r.score+' / 100')+'<h2>'+(r.score===100?'✓ Cleared to facilitate':'Review and try again')+'</h2>'+esc(s.name)+' · '+new Date(r.date).toLocaleDateString('en-SG')+(r.score<100?btn('Redo missed questions','retry()'):'')+btn('Review all answers',"directoryReview('Questions')")+btn('Restart full training','reset()')+names.map((n,k)=>{
+ return draw('<div style="text-align:center;padding:8px 0 4px"><img src="'+pics[1]+'" alt="Youth Inspired Consulting" style="width:min(280px,80%);height:auto"><div style="font-size:clamp(64px,18vw,110px);font-weight:800;line-height:1.05;color:#007c7b;margin:18px 0 4px">'+r.score+'<span style="font-size:.45em;color:#52696a"> / 100</span></div><div style="font-size:clamp(28px,7vw,40px);font-weight:800;line-height:1.2;color:#193d40">'+(r.score===100?'✓ Cleared to facilitate':'Review and try again')+'</div><p style="font-size:18px;color:#52696a;margin:12px 0 20px">'+esc(s.name)+' · '+new Date(r.date).toLocaleDateString('en-SG')+'</p></div>'+(r.score<100?btn('Redo missed questions','retry()'):'')+btn('Review all answers',"directoryReview('Questions')")+btn('Restart full training','reset()')+names.map((n,k)=>{
  const a=wrong().filter(t=>t.m===k)
  return a.length?'<h2>'+n+'</h2>'+a.map(t=>'<div class="card">'+tag(t.station||t.h)+'<p><b>'+t.q+'</b></p>Your answer · '+t.o[s.answers[t.id]]+'<br>Correct · '+t.o[t.c]+'<p>'+t.x+'</p>'+btn('Review section','reference('+pages.slice(0,t.i).findLast(x=>!x.q).i+')')+'</div>').join(''):''
  }).join(''),next('Open field reference',"go('ref')"))
