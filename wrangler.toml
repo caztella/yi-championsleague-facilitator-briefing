@@ -7,5 +7,5 @@ directory = "./public"
 binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
-database_name = "yi-champions"
+database_name = "yi-championsleague-facilitator-brief-results"
 database_id = "c7325aa4-dd30-4efd-8988-370e8231f8ae"
