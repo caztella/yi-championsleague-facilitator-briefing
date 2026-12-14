@@ -47,25 +47,7 @@
     "s": "When an incident occurs, report it directly into the YI WhatsApp group chat using the incident report template below. Report first, then continue managing the situation with your group."
    },
    {
-    "s": "⚠️ Incident Report ⚠️"
-   },
-   {
-    "s": "Who (Name):"
-   },
-   {
-    "s": "Group / Class:"
-   },
-   {
-    "s": "Where:"
-   },
-   {
-    "s": "When:"
-   },
-   {
-    "s": "What happened (explain nature of the incident):"
-   },
-   {
-    "s": "Current status (explain how the student is right now and what was done):"
+    "copy": "⚠️ Incident Report ⚠️\nWho (Name):\nGroup / Class:\nWhere:\nWhen:\nWhat happened (explain nature of the incident):\nCurrent status (explain how the student is right now and what was done):"
    }
   ],
   "old": 148
