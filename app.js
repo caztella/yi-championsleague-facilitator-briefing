@@ -155,7 +155,7 @@ function content(p){
  if(b.table){out+=content({h:'Table',table:b.table});continue}
  if(b.video){out+=demo(b.video);continue}
  if(b.copy){out+='<div class="card"><pre style="white-space:pre-wrap;font-family:inherit;margin:0 0 12px">'+esc(b.copy)+'</pre><button class="primary" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(()=>this.textContent=\'Copied ✓\')">Copy template</button></div>';continue}
- out+=b.img?b.img.map(i=>pic(i,['','Youth Inspired Consulting','Programme flow','Five Practices','Kolb learning cycle','Share, analyse, transfer'][i]||p.h)).join(''):b.b?'<li>'+b.s+'</li>':'<p>'+b.s+'</p>'
+ out+=b.img?b.img.map(i=>pic(i,['','Youth Inspired Consulting','Programme flow','Five Practices','Kolb learning cycle','Share, analyse, transfer'][i]||p.h)).join(''):b.b?'<li>'+b.s+'</li>':b.s&&b.s.includes('Facilitator Reflection')?'<div style="background:#e6f4f2;border-left:6px solid #007c7b;border-radius:12px;padding:18px;margin:18px 0;font-size:20px;line-height:1.5"><div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#007c7b;font-weight:800">Pause and reflect</div></div>':'<p>'+b.s+'</p>'
  }
  if(list)out+='</'+list+'>'
  if(p.h.includes('Participant Instruction'))out='<div class="card">'+tag('Read aloud')+out+'</div>'
