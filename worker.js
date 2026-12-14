@@ -24,6 +24,7 @@ export default {async fetch(req,env){
  return json((await env.DB.prepare('SELECT id,name,contact,date,seconds,score,number,modules,wrong FROM attempts WHERE id < ? ORDER BY id DESC LIMIT 100').bind(cursor).all()).results)}
  return new Response(admin,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}})
  }
+ if(u.pathname==='/info'){const r=await env.ASSETS.fetch(new Request(u.origin+'/',req));const html=(await r.text()).replace('</head>','<script>window.INFO=1</script></head>');return new Response(html,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}})}
  if(u.pathname!=='/attempt')return env.ASSETS.fetch(req)
  if(req.method!=='POST'||!req.headers.get('content-type')?.startsWith('application/json')||(req.headers.has('origin')&&req.headers.get('origin')!==u.origin))return fail()
  let data
