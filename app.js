@@ -95,6 +95,7 @@ function move(d){
 function finish(){
  if(s.result)return go('results')
  let p=missing();if(p)return openPage(p.i)
+ if(window.INFO)return go('infoend')
  if(!safety.every(ok))return go('recap')
  go('identity')
 }
@@ -178,7 +179,7 @@ function render(){
  if(s.mode==='page'&&!allowed(pages[s.i]))s.i=Math.min(firstPending()?.i??pages.length-1,safety.every(ok)?pages.length-1:safety.at(-1).i)
 
  const p=pages[s.i],m=p.m,g=group(m),a=g.indexOf(p)+1,mode=s.mode
- if(mode==='home')return draw('<div class="hero"><svg viewBox="0 0 300 300" fill="none" stroke="#7eccc2" stroke-width="3"><g transform="rotate(-24 150 150)"><rect x="35" y="8" width="230" height="284" rx="15"/><circle cx="150" cy="150" r="58"/><path d="M35 150H265M87 8v45h126V8M87 292v-45h126v45"/><circle cx="150" cy="150" r="6"/></g></svg>'+tag('Youth Inspired Consulting')+head('Champions<br><strong>League</strong>')+'<p>Facilitator Walkthrough</p></div><h2>Before your first assignment</h2>Learn how to guide a group, run the stations and respond to incidents. Allow 30–45 minutes. You’ll need 100% to be cleared.<p class="note">Progress saves on this device. Enter your name at the end. '+(offline?'Offline preview · Results stay on this device.':'')+'</p>',next('Start walkthrough','finish()'))
+ if(mode==='home')return draw('<div class="hero"><svg viewBox="0 0 300 300" fill="none" stroke="#7eccc2" stroke-width="3"><g transform="rotate(-24 150 150)"><rect x="35" y="8" width="230" height="284" rx="15"/><circle cx="150" cy="150" r="58"/><path d="M35 150H265M87 8v45h126V8M87 292v-45h126v45"/><circle cx="150" cy="150" r="6"/></g></svg>'+tag('Youth Inspired Consulting')+head('Champions<br><strong>League</strong>')+'<p>Facilitator Walkthrough</p></div><h2>Before your first assignment</h2>Learn how to guide a group, run the stations and respond to incidents. '+(window.INFO?'Briefing version, no quizzes.':'Allow 30–45 minutes. You’ll need 100% to be cleared.')+'<p class="note">Progress saves on this device. '+(window.INFO?'':'Enter your name at the end. ')+(offline?'Offline preview · Results stay on this device.':'')+'</p>',next('Start walkthrough','finish()'))
  if(mode==='summary'){
  const left=required().filter(t=>!done(t)),count=required().length
  return draw(tag('Training progress')+head((count-left.length)+' of '+count+' pages complete')+
@@ -200,6 +201,7 @@ function render(){
  (read?btn('Search reference',"go('ref')"):s.result?btn('View results',"go('results')"):''),
  back('move(-1)')+pager+forward)
  }
+ if(mode==='infoend')return draw(tag('Briefing version')+head('End of the walkthrough')+'<p>That is every content screen, with no quizzes. Nothing was submitted.</p>'+btn('Restart from the beginning','reset()'),back(jump(s.i))+next('Modules',"document.getElementById('menu').click()"))
  if(mode==='recap')return draw(tag('Safety check')+head(safety.filter(ok).length+' of 6 correct')+'All six answers must be correct. Review the safety steps and try again.',back(jump(s.i))+next('Retry missed safety questions','retrySafety()'))
  if(mode==='identity')return draw(tag('Last step')+head('Record your result')+'<form id="who" onsubmit="submitResult(event)"><label>Full name<input name="person" autocomplete="name" required maxlength="120" pattern=".*\\S.*" value="'+esc(s.name)+'"></label><label>Phone or email (optional)<input name="contact" maxlength="160" value="'+esc(s.contact)+'"></label><p>'+(offline?'Offline preview. This result stays on this device.':'Youth Inspired will receive your name, contact details, answers, score and time taken.')+'</p><p id="err" role="alert"></p></form>',back(jump(s.i))+next('View result',"$('who').requestSubmit()"))
  if(mode==='results'){
