@@ -637,6 +637,33 @@
    },
    {
     "s": "A zero-point attempt must still be recorded."
+   },
+   {
+    "s": "<b>Recording on paper:</b>"
+   },
+   {
+    "s": "Write clearly in pen, one line per attempt, in the order attempts happen",
+    "b": 1
+   },
+   {
+    "s": "Check the group number with the team before writing, wrong group numbers are the hardest error to untangle later",
+    "b": 1
+   },
+   {
+    "s": "Record the actual result first, then the points. Never write points alone",
+    "b": 1
+   },
+   {
+    "s": "Made a mistake? Cross it out with one line, write the correction beside it, and initial it. Do not erase or scribble over",
+    "b": 1
+   },
+   {
+    "s": "Keep the sheet at your station, dry and visible. It does not travel with any team",
+    "b": 1
+   },
+   {
+    "s": "At the end, hand your completed sheet to the Lead Facilitator before you leave your station",
+    "b": 1
    }
   ],
   "old": 90
