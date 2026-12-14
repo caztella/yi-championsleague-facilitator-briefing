@@ -12,10 +12,12 @@ for(const f of files){
  if(p.q){if(key[p.id]||!p.o[p.c])throw Error(p.id);key[p.id]=p}
  pages.push(p)
  }}
+fs.mkdirSync('public/images',{recursive:true})
 const pics=[null,13,1,10,3,4,9,7,6,12,14,8,2,22,19,16,5,15,11,21,20].map(n=>{
  if(!n)return ''
- const f='images/image'+n, jpg=fs.existsSync(f+'.jpg')
- return 'data:image/'+(jpg?'jpeg':'png')+';base64,'+fs.readFileSync(f+(jpg?'.jpg':'.png')).toString('base64')
+ const f='images/image'+n, jpg=fs.existsSync(f+'.jpg'), ext=jpg?'.jpg':'.png'
+ fs.copyFileSync(f+ext,'public/images/image'+n+ext)
+ return '/images/image'+n+ext
 })
 fs.mkdirSync('public',{recursive:true})
 write('key.js','export default '+JSON.stringify(key))
