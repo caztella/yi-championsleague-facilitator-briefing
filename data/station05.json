@@ -1,0 +1,206 @@
+[
+ {
+  "m": 6,
+  "station": "Station 5: Tilt-A-Cup",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Participants work in pairs",
+    "b": 1
+   },
+   {
+    "s": "One person holds the cup stack from the bottom using one hand",
+    "b": 1
+   },
+   {
+    "s": "Holding the stack anywhere else is cheating, even though it makes the catch much easier",
+    "b": 1
+   },
+   {
+    "s": "The other person bounces the ping-pong ball",
+    "b": 1
+   },
+   {
+    "s": "The stack-holder catches the ball after one bounce, then places the top cup at the bottom of the stack",
+    "b": 1
+   },
+   {
+    "s": "Slow and steady can win, rushing the bounce makes the partner miss",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record successful pairs or the completion outcome according to the event's rules",
+    "b": 1
+   },
+   {
+    "video": "https://www.youtube.com/watch?v=hjAmkXTOxpc"
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 5: Tilt-A-Cup",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Cups",
+    "b": 1
+   },
+   {
+    "s": "Ping-pong balls",
+    "b": 1
+   },
+   {
+    "s": "Arrange materials into the required stacks",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Collect all cups and ping-pong balls",
+    "b": 1
+   },
+   {
+    "s": "Check no cups or balls are missing or damaged",
+    "b": 1
+   },
+   {
+    "s": "Restack the cups into the required starting arrangement",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 5: Tilt-A-Cup",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> In pairs, one person holds the cup stack from the bottom using one hand. The other person bounces the ping-pong ball. The stack-holder catches the ball after one bounce, then places the top cup at the bottom of the stack. The fastest time for XXX pairs to complete the challenge earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> In pairs, one person holds the cup stack from the bottom using one hand. The other person bounces the ping-pong ball. The stack-holder catches the ball after one bounce, then places the top cup at the bottom of the stack. The team with the most pairs completing the challenge within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Supporting the stack incorrectly",
+    "b": 1
+   },
+   {
+    "s": "Multiple bounces",
+    "b": 1
+   },
+   {
+    "s": "Unauthorized role changes",
+    "b": 1
+   },
+   {
+    "s": "Incorrectly claiming a successful catch",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 5: Tilt-A-Cup",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Interdependence</b>"
+   },
+   {
+    "s": "Do teammates recognise that success depends on both partners?",
+    "b": 1
+   },
+   {
+    "s": "<b>Communication</b>"
+   },
+   {
+    "s": "How do partners coordinate their timing?",
+    "b": 1
+   },
+   {
+    "s": "<b>Patience</b>"
+   },
+   {
+    "s": "How do participants respond to repeated failed catches?",
+    "b": 1
+   },
+   {
+    "s": "<b>Coaching</b>"
+   },
+   {
+    "s": "Do partners provide useful feedback or become frustrated?",
+    "b": 1
+   },
+   {
+    "s": "<b>Role allocation</b>"
+   },
+   {
+    "s": "How are roles selected?",
+    "b": 1
+   },
+   {
+    "s": "Are participants willing to try unfamiliar responsibilities?",
+    "b": 1
+   },
+   {
+    "s": "<b>Integrity under temptation</b>"
+   },
+   {
+    "s": "It is very easy to cheat by not holding the cup stack at the bottom, who resists the temptation?",
+    "b": 1
+   },
+   {
+    "s": "Slow and steady can win here, who paces the bounce so their partner can catch?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "How many bounces before the catch?",
+  "o": [
+   "None",
+   "One",
+   "Two"
+  ],
+  "c": 1,
+  "x": "One.",
+  "id": "Q47",
+  "station": "Station 5: Tilt-A-Cup",
+  "old": 239
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "A player grips the side of the stack. What changes?",
+  "o": [
+   "Use both hands",
+   "Keep the grip",
+   "Hold it from the bottom with one hand"
+  ],
+  "c": 2,
+  "x": "Hold it from the bottom with one hand.",
+  "id": "Q48",
+  "station": "Station 5: Tilt-A-Cup",
+  "old": 240
+ }
+]

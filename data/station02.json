@@ -1,0 +1,185 @@
+[
+ {
+  "m": 6,
+  "station": "Station 2: Move As One: Jumping Jacks",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Participants collectively complete the assigned number of jumping jacks",
+    "b": 1
+   },
+   {
+    "s": "Repetitions may be distributed among members or completed together, depending on the approved format",
+    "b": 1
+   },
+   {
+    "s": "The definition of a jumping jack is fluid. Allow them to challenge the process",
+    "b": 1
+   },
+   {
+    "s": "E.g. saying jack while jumping, showing a picture of a guy named Jack and making him jump etc.",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record the verified number of repetitions",
+    "b": 1
+   },
+   {
+    "img": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 2: Move As One: Jumping Jacks",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Clear movement area",
+    "b": 1
+   },
+   {
+    "s": "Boundary markings where required",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "No equipment to reset",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 2: Move As One: Jumping Jacks",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> As a team, you need to complete XXX jumping jacks. The fastest time to complete XXX jumping jacks earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> As a team, you need to complete as many jumping jacks as you can within XXX minutes. The team with the most jumping jacks within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Incomplete movements",
+    "b": 1
+   },
+   {
+    "s": "Incorrect counting",
+    "b": 1
+   },
+   {
+    "s": "Unsafe spacing",
+    "b": 1
+   },
+   {
+    "s": "Disrupting other participants",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 2: Move As One: Jumping Jacks",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Coordination</b>"
+   },
+   {
+    "s": "Does the team attempt to synchronise movements?",
+    "b": 1
+   },
+   {
+    "s": "Does it divide the task strategically?",
+    "b": 1
+   },
+   {
+    "s": "<b>Communication</b>"
+   },
+   {
+    "s": "How does the team count repetitions accurately?",
+    "b": 1
+   },
+   {
+    "s": "Are there disagreements over counting?",
+    "b": 1
+   },
+   {
+    "s": "<b>Motivation</b>"
+   },
+   {
+    "s": "How do participants maintain morale during repetitive tasks?",
+    "b": 1
+   },
+   {
+    "s": "<b>Adaptability</b>"
+   },
+   {
+    "s": "Does the team change its approach when members become tired?",
+    "b": 1
+   },
+   {
+    "s": "<b>Encouragement as the winning condition</b>"
+   },
+   {
+    "s": "When a teammate gets tired and slow, what encouragement is given?",
+    "b": 1
+   },
+   {
+    "s": "Encouragement can literally be the winning condition in this game, who keeps the team going?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "What counts towards the target?",
+  "o": [
+   "Seconds spent moving",
+   "Completed jumping jacks",
+   "Only the fastest player’s total"
+  ],
+  "c": 1,
+  "x": "Completed jumping jacks.",
+  "id": "Q41",
+  "station": "Station 2: Move As One: Jumping Jacks",
+  "old": 201
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "Someone makes a partial movement. What do you flag?",
+  "o": [
+   "A timing fault",
+   "A false start",
+   "An incomplete rep"
+  ],
+  "c": 2,
+  "x": "An incomplete rep.",
+  "id": "Q42",
+  "station": "Station 2: Move As One: Jumping Jacks",
+  "old": 202
+ }
+]

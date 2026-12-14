@@ -1,0 +1,204 @@
+[
+ {
+  "m": 6,
+  "station": "Station 3: Zoom Out: The Big Picture Challenge",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Participants must arrange the mixed images into the correct sequences",
+    "b": 1
+   },
+   {
+    "s": "They must determine how the pictures relate to one another",
+    "b": 1
+   },
+   {
+    "s": "The challenge may have a time limit",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Verify correct sequencing and record the result and completion time where required",
+    "b": 1
+   },
+   {
+    "img": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 3: Zoom Out: The Big Picture Challenge",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Two sets of Zoom picture cards",
+    "b": 1
+   },
+   {
+    "s": "Mix both sets before the attempt",
+    "b": 1
+   },
+   {
+    "s": "Ensure all cards are present",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Collect all picture cards",
+    "b": 1
+   },
+   {
+    "s": "Check both sets are complete",
+    "b": 1
+   },
+   {
+    "s": "Mix both sets together again",
+    "b": 1
+   },
+   {
+    "s": "Lay both sets face down ready for the next team",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 3: Zoom Out: The Big Picture Challenge",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> As a team, there are two sets of picture cards face down in front of you. Arrange them into two lines that make sense. The time starts when you turn the cards over. The fastest time to turn over the cards and complete the two sets correctly earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> As a team, there are two sets of picture cards face down in front of you. Arrange them into two lines that make sense. The time starts when you turn the cards over. The team that completes the two sets correctly within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Sharing solutions",
+    "b": 1
+   },
+   {
+    "s": "Photographing answers",
+    "b": 1
+   },
+   {
+    "s": "Continuing after time expires",
+    "b": 1
+   },
+   {
+    "s": "Missing or misplaced cardThirty numbered clue cards",
+    "b": 1
+   },
+   {
+    "s": "Arrange cards randomly face down in the playing area",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 3: Zoom Out: The Big Picture Challenge",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Big-picture thinking</b>"
+   },
+   {
+    "s": "Do participants focus only on individual cards or consider the overall sequence?",
+    "b": 1
+   },
+   {
+    "s": "<b>Information sharing</b>"
+   },
+   {
+    "s": "Do participants explain what they notice?",
+    "b": 1
+   },
+   {
+    "s": "Does everyone share useful information?",
+    "b": 1
+   },
+   {
+    "s": "<b>Listening</b>"
+   },
+   {
+    "s": "Are ideas considered before being rejected?",
+    "b": 1
+   },
+   {
+    "s": "<b>Assumptions</b>"
+   },
+   {
+    "s": "Do participants become overly attached to their initial interpretation?",
+    "b": 1
+   },
+   {
+    "s": "<b>Adaptability</b>"
+   },
+   {
+    "s": "How does the team respond when its sequence does not work?",
+    "b": 1
+   },
+   {
+    "s": "<b>Rushing versus checking</b>"
+   },
+   {
+    "s": "Does the team rush to finish and end up with one picture wrong, wasting minutes of work?",
+    "b": 1
+   },
+   {
+    "s": "Who slows down to check the lines are correct, even though checking takes an extra 10 to 20 seconds?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "What should players form?",
+  "o": [
+   "Two ordered picture sequences",
+   "A single stack",
+   "Pairs of identical cards"
+  ],
+  "c": 0,
+  "x": "Two ordered picture sequences.",
+  "id": "Q43",
+  "station": "Station 3: Zoom Out: The Big Picture Challenge",
+  "old": 213
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "A previous team tells them the order. What is the issue?",
+  "o": [
+   "Incorrect equipment",
+   "Sharing solutions",
+   "No issue"
+  ],
+  "c": 1,
+  "x": "Sharing solutions.",
+  "id": "Q44",
+  "station": "Station 3: Zoom Out: The Big Picture Challenge",
+  "old": 214
+ }
+]

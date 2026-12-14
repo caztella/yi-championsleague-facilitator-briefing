@@ -1,0 +1,702 @@
+[
+ {
+  "m": 1,
+  "h": "Your role during free-flow play",
+  "body": [
+   {
+    "s": "<b>Stay with your assigned group.</b> Let participants choose their next station and decide how to tackle it. Watch for one decision you can revisit in the debrief."
+   },
+   {
+    "s": "Champions League is a <b>free-flow, station-based experiential learning programme</b>. Participants collaborate within teams to complete a series of challenges and earn points."
+   },
+   {
+    "s": "The programme is designed to provide a structured environment in which participants have freedom to make their own decisions, select challenges, experiment with strategies, experience difficulties and learn through their interactions."
+   }
+  ],
+  "old": 14
+ },
+ {
+  "m": 1,
+  "h": "How the programme runs",
+  "body": [
+   {
+    "s": "Before attending this briefing, facilitators should have read their programme-specific outline. This standard briefing focuses on how to facilitate the experience rather than the objectives of any particular programme."
+   },
+   {
+    "img": [
+     2
+    ]
+   },
+   {
+    "s": "The Champions League programme flow, from welcome to after-action review."
+   }
+  ],
+  "old": 15
+ },
+ {
+  "m": 1,
+  "h": "1. Introduction",
+  "q": "In Champions League, you follow:",
+  "o": [
+   "Your assigned group.",
+   "One station all day.",
+   "The Lead Facilitator.",
+   "The scoreboard."
+  ],
+  "c": 0,
+  "x": "You are a group facilitator, not a station master.",
+  "id": "Q1",
+  "old": 16
+ },
+ {
+  "m": 1,
+  "h": "1. Introduction",
+  "q": "What should you observe for the debrief?",
+  "o": [
+   "Only scores",
+   "Specific group behaviours",
+   "Only the winner"
+  ],
+  "c": 1,
+  "x": "Specific group behaviours.",
+  "id": "Q2",
+  "old": 17
+ },
+ {
+  "m": 1,
+  "h": "2. Programme Learning Opportunities",
+  "body": [
+   {
+    "s": "The purpose of this document is not to outline how the game can be played and debriefed given any specific programme objectives. Please refer to your programme specific facilitator briefing to understand the objectives of the programme."
+   },
+   {
+    "s": "Some common applications of Champions League include, but are not limited to:"
+   }
+  ],
+  "old": 18
+ },
+ {
+  "m": 1,
+  "h": "2.1 Team Building",
+  "body": [
+   {
+    "s": "The game can surface behaviours involving:"
+   },
+   {
+    "s": "Communication and active listening",
+    "b": 1
+   },
+   {
+    "s": "Trust and collaboration",
+    "b": 1
+   },
+   {
+    "s": "Team coordination and shared responsibility",
+    "b": 1
+   },
+   {
+    "s": "Inclusion and participation",
+    "b": 1
+   },
+   {
+    "s": "Group decision-making",
+    "b": 1
+   },
+   {
+    "s": "Conflict management",
+    "b": 1
+   },
+   {
+    "s": "Adaptability and collective problem-solving",
+    "b": 1
+   },
+   {
+    "s": "Encouragement and mutual support",
+    "b": 1
+   }
+  ],
+  "old": 19
+ },
+ {
+  "m": 1,
+  "h": "2.2 The Leadership Challenge",
+  "body": [
+   {
+    "s": "The game can also provide opportunities to explore the Five Practices of Exemplary Leadership:"
+   },
+   {
+    "img": [
+     3
+    ]
+   },
+   {
+    "s": "The Five Practices of Exemplary Leadership."
+   },
+   {
+    "s": "Facilitators should be able to recognise these practices in participants' actions, but they are not expected to deliver lengthy theoretical explanations during gameplay."
+   }
+  ],
+  "old": 21
+ },
+ {
+  "m": 1,
+  "h": "2.2 The Leadership Challenge",
+  "old": 22,
+  "body": [
+   {
+    "s": "<b>Facilitator Reflection</b>"
+   },
+   {
+    "s": "As you read this document, ask yourself..."
+   },
+   {
+    "s": "Which learning objectives have been identified in the programme outline?"
+   },
+   {
+    "s": "Based on your experience working with children and youths, what do you think you would observe through the course of this game?"
+   },
+   {
+    "s": "How would you do a S-A-T debrief based on that?"
+   },
+   {
+    "s": "Do not decide in advance what participants must learn from each game. Be open to learning points emerging from their actual experiences."
+   }
+  ]
+ },
+ {
+  "m": 1,
+  "h": "2.2 The Leadership Challenge",
+  "q": "Champions League is mainly designed to develop:",
+  "o": [
+   "Physical fitness only.",
+   "Exam technique.",
+   "Teamwork, communication and leadership through games and reflection.",
+   "Individual competition skills."
+  ],
+  "c": 2,
+  "x": "The games are the vehicle; teamwork and leadership learning is the point. ",
+  "id": "Q3",
+  "old": 23
+ },
+ {
+  "m": 1,
+  "h": "2.2 The Leadership Challenge",
+  "q": "What helps students learn from play?",
+  "o": [
+   "Reflecting on team decisions",
+   "Skipping discussion",
+   "Announcing a winner"
+  ],
+  "c": 0,
+  "x": "Reflecting on team decisions.",
+  "id": "Q4",
+  "old": 24
+ },
+ {
+  "m": 1,
+  "h": "3. Structured Facilitation, Unstructured Play",
+  "body": [
+   {
+    "s": "Our principle is to provide a <b>structured environment for participants to play and learn in an unstructured manner</b>."
+   },
+   {
+    "s": "The structure includes:"
+   },
+   {
+    "s": "Clear rules and instructions",
+    "b": 1
+   },
+   {
+    "s": "Safe activity boundaries",
+    "b": 1
+   },
+   {
+    "s": "Equipment and station preparation",
+    "b": 1
+   },
+   {
+    "s": "Fair and consistent scoring",
+    "b": 1
+   },
+   {
+    "s": "Appropriate facilitator supervision",
+    "b": 1
+   }
+  ],
+  "old": 25
+ },
+ {
+  "m": 1,
+  "h": "3. Structured Facilitation, Unstructured Play",
+  "body": [
+   {
+    "s": "Within this structure, participants should be free to:"
+   },
+   {
+    "s": "Choose their challenges",
+    "b": 1
+   },
+   {
+    "s": "Make strategic decisions",
+    "b": 1
+   },
+   {
+    "s": "Assign responsibilities",
+    "b": 1
+   },
+   {
+    "s": "Experiment with different approaches",
+    "b": 1
+   },
+   {
+    "s": "Make mistakes",
+    "b": 1
+   },
+   {
+    "s": "Encounter difficulties",
+    "b": 1
+   },
+   {
+    "s": "Reflect and adjust their strategies and behaviours",
+    "b": 1
+   },
+   {
+    "s": "Try again",
+    "b": 1
+   },
+   {
+    "s": "The facilitator's role is to support this process without unnecessarily taking control."
+   }
+  ],
+  "old": 26
+ },
+ {
+  "m": 1,
+  "h": "3.1 Facilitate Rather Than Direct",
+  "body": [
+   {
+    "s": "Avoid immediately providing solutions when students struggle."
+   },
+   {
+    "s": "Instead, consider asking questions that guide them along the right line of thinking, such as:"
+   },
+   {
+    "s": "What happened there? (even though this might be obvious, getting students to name it out loud is useful)",
+    "b": 1
+   },
+   {
+    "s": "Are you sure this is the fastest way?",
+    "b": 1
+   },
+   {
+    "s": "Is there a more efficient way?",
+    "b": 1
+   },
+   {
+    "s": "Who might be better suited for this challenge?",
+    "b": 1
+   },
+   {
+    "s": "Could you divide the task differently?",
+    "b": 1
+   },
+   {
+    "s": "What could you change from your previous attempt?",
+    "b": 1
+   },
+   {
+    "s": "Is everyone getting a chance to contribute?",
+    "b": 1
+   },
+   {
+    "s": "Are you helping one another or taking over?",
+    "b": 1
+   },
+   {
+    "s": "How are you responding when someone makes a mistake?",
+    "b": 1
+   },
+   {
+    "s": "Sometimes, the most effective intervention is to step back and allow participants to experience the consequences of their decisions. However, autonomy does not override safety, dignity or fair play."
+   }
+  ],
+  "old": 28
+ },
+ {
+  "m": 1,
+  "h": "3.1 Facilitate Rather Than Direct",
+  "old": 30,
+  "body": [
+   {
+    "s": "<b>Facilitator Reflection</b>"
+   },
+   {
+    "s": "Be comfortable with letting them try, fail, and feel negative emotions. What is the value of doing so? How will you turn such chaotic playing into structured learning?"
+   }
+  ]
+ },
+ {
+  "m": 1,
+  "h": "3.2 Your Role: Group Facilitator, Not Station Master",
+  "body": [
+   {
+    "s": "You will follow your assigned group throughout the experience. You are not stationed at one game, and your job is not to run the station for them."
+   },
+   {
+    "s": "As a facilitator, you have 2 modes: <b>directing</b>, which is taking charge when safety, timing or disputes require it, and <b>accompanying</b>, which is walking alongside the team, prompting and encouraging while they struggle productively. <b>Judge which mode the moment needs, and be willing to switch fast.</b>"
+   }
+  ],
+  "old": 31
+ },
+ {
+  "m": 1,
+  "h": "Your responsibilities",
+  "body": [
+   {
+    "s": "Your responsibilities are to:"
+   },
+   {
+    "s": "Keep students safe",
+    "b": 1
+   },
+   {
+    "s": "Make sure everyone is meaningfully involved",
+    "b": 1
+   },
+   {
+    "s": "Ensure the rules are followed",
+    "b": 1
+   },
+   {
+    "s": "Verify and record scores accurately",
+    "b": 1
+   },
+   {
+    "s": "Observe how students work together",
+    "b": 1
+   },
+   {
+    "s": "Prompt them to think instead of giving them the answer",
+    "b": 1
+   }
+  ],
+  "old": 32
+ },
+ {
+  "m": 1,
+  "h": "When to step back",
+  "body": [
+   {
+    "s": "The aim is to get students to think, adjust and take ownership of their team's decisions. People remember what they felt, not what they were told. A student will forget your explanation of teamwork but remember the frustration of the tower falling and the elation when it stood. The debrief attaches the lesson to that feeling, so a flat debrief can waste a powerful game experience."
+   },
+   {
+    "s": "Learn when to stand inside and outside the group:"
+   },
+   {
+    "s": "Inside means you are connected to the group and students trust you",
+    "b": 1
+   },
+   {
+    "s": "Outside means you step back and observe the pattern, who leads, who is excluded, where the energy drops",
+    "b": 1
+   },
+   {
+    "s": "Good rapport comes from inside, good observation notes for debrief come from outside. You need both",
+    "b": 1
+   }
+  ],
+  "old": 33
+ },
+ {
+  "m": 1,
+  "h": "3.2 Your Role: Group Facilitator, Not Station Master",
+  "q": "A student is hurt mid-station. What do you do?",
+  "o": [
+   "Take charge, stop the activity and make sure the student is safe.",
+   "Let the group decide what to do.",
+   "Keep observing quietly.",
+   "Ask the group how they feel about it."
+  ],
+  "c": 0,
+  "x": "Safety first: take charge immediately, reflect later.",
+  "id": "Q5",
+  "old": 34
+ },
+ {
+  "m": 1,
+  "h": "3.2 Your Role: Group Facilitator, Not Station Master",
+  "q": "Why do students cheat in games?",
+  "o": [
+   "They are dishonest people.",
+   "Winning or status matters more than the learning.",
+   "The rules are too hard.",
+   "Facilitators allow it."
+  ],
+  "c": 1,
+  "x": "Cheating is information about emphasis, not only misconduct.",
+  "id": "Q6",
+  "old": 35
+ },
+ {
+  "m": 1,
+  "h": "3.3 Facilitation Skills",
+  "body": [
+   {
+    "s": "<b>Facilitative listening:</b>"
+   },
+   {
+    "s": "Ordinary listening is waiting for your turn to talk. Facilitative listening is listening to help the group think. When students feel heard, they say the next, more honest thing. Three things you can do:"
+   },
+   {
+    "s": "<b>Paraphrase</b> what you heard, in your own words, and check it: \"So your team changed plan halfway, is that right?\" This confirms understanding and shows the student their point landed",
+    "b": 1
+   },
+   {
+    "s": "<b>Draw people out</b> instead of accepting the first short answer: \"Say more about that\" or \"What makes you say that?\" The useful reflection is usually one question deeper than the first response",
+    "b": 1
+   },
+   {
+    "s": "<b>Balance participation</b> so the same two voices do not run the discussion. Invite quieter students in through pairs first, and thank frequent speakers before redirecting to others",
+    "b": 1
+   }
+  ],
+  "old": 36
+ },
+ {
+  "m": 1,
+  "h": "3.3 Facilitation Skills",
+  "body": [
+   {
+    "s": "<b>When too many people want to talk at the same time, you can do: </b>"
+   },
+   {
+    "s": "Stacking: when several students want to respond, name the speaking order, \"You first, then you, then you\", so everyone relaxes knowing their turn is guaranteed",
+    "b": 1
+   },
+   {
+    "s": "Parking lot: write real but off-topic points on a flipchart or whiteboard and return to them later, so the student feels heard and the discussion stays on track",
+    "b": 1
+   }
+  ],
+  "old": 37
+ },
+ {
+  "m": 1,
+  "h": "Working with difficult group members",
+  "body": [
+   {
+    "s": "<b>Dealing with difficult members of the group:</b>"
+   },
+   {
+    "s": "<b>The dominator: </b>thank them for their contribution, then redirect",
+    "b": 1
+   },
+   {
+    "s": "\"Let us hear from someone who has not spoken yet\"",
+    "b": 1
+   },
+   {
+    "s": "“I want to hear from someone on this side of the group”",
+    "b": 1
+   },
+   {
+    "s": "<b>The silent student:</b> do not put them on the spot. Use think-pair-share so they rehearse in safety before speaking to the group",
+    "b": 1
+   },
+   {
+    "s": "<b>The disruptor or joker:</b> call out the behaviour, not the person, and reconnect them to the task with a role or a direct question",
+    "b": 1
+   },
+   {
+    "s": "<b>The withdrawn student: </b>check in quietly one to one. It may be fatigue, heat or something outside the programme",
+    "b": 1
+   }
+  ],
+  "old": 38
+ },
+ {
+  "m": 1,
+  "h": "3.3 Facilitation Skills",
+  "body": [
+   {
+    "s": "<b>When to advocate and when to inquire:</b>"
+   },
+   {
+    "s": "Inquiring is asking. E.g. \"What happened there?\""
+   },
+   {
+    "s": "Advocating is stating your view. E.g. \"You guys should have planned beforehand.\""
+   },
+   {
+    "s": "Facilitators who only inquire can feel evasive while facilitators who only advocate end up giving a lecture. Good facilitators inquire first so students interpret the issue for themselves, then advocate briefly if the students miss something important, then inquire again about what they make of the thing they missed."
+   }
+  ],
+  "old": 39
+ },
+ {
+  "m": 1,
+  "h": "3.3 Facilitation Skills",
+  "q": "One student dominates every debrief. First move?",
+  "o": [
+   "Ignore them.",
+   "Remove them.",
+   "Thank them, then invite someone who has not spoken.",
+   "End the debrief."
+  ],
+  "c": 2,
+  "x": "Thank the speaker and make space for another voice.",
+  "id": "Q7",
+  "old": 40
+ },
+ {
+  "m": 1,
+  "h": "3.3 Facilitation Skills",
+  "q": "A real but off-topic point comes up.",
+  "o": [
+   "Shut it down.",
+   "Debate it now.",
+   "Pretend not to hear.",
+   "Parking lot it visibly and return later."
+  ],
+  "c": 3,
+  "x": "Recording the point lets you revisit it without losing focus.",
+  "id": "Q8",
+  "old": 41
+ },
+ {
+  "m": 1,
+  "h": "3.3 Facilitation Skills",
+  "q": "A student says, \"Our plan failed because nobody listened.\" What is the best facilitative listening response?",
+  "o": [
+   "\"So you felt unheard when the group decided. Did I get that right?\"",
+   "\"You should have spoken louder.\"",
+   "\"Let us summarise the whole day.\"",
+   "\"Don't you think it was your fault too?\""
+  ],
+  "c": 0,
+  "x": "Say back what you heard in your own words and check you understood.",
+  "id": "Q9",
+  "old": 42
+ },
+ {
+  "m": 1,
+  "h": "4. Understanding Group Dynamics",
+  "body": [
+   {
+    "s": "Group dynamics refers to how participants interact, influence one another, communicate and make decisions within a group. These dynamics are particularly important during Champions League because participants have considerable freedom."
+   }
+  ],
+  "old": 43
+ },
+ {
+  "m": 1,
+  "h": "4.1 Tuckman's Stages of Group Development",
+  "table": [
+   [
+    "<b>Stage</b>",
+    "<b>Interpersonal</b>",
+    "<b>Task</b>"
+   ],
+   [
+    "Forming",
+    "• Start to get to know &amp; accept one another • Share personal information",
+    "• Establish Group Norms • Break the “Ice”"
+   ],
+   [
+    "Storming",
+    "• Members compete for status &amp; power struggles occur • Tensions arise as individuals assert themselves",
+    "• Establish “Rules of Engagement” • Clarify expectations and details of tasks"
+   ],
+   [
+    "Norming",
+    "• Members become more accepting of each other • Open discussion, exchange of ideas",
+    "• Be mindful of cliques and group think • Challenge the thought processes"
+   ],
+   [
+    "Performing",
+    "• Members become interdependent &amp; can now focus on tasks",
+    "• Members ready to work • Work can be completed with little agreement"
+   ]
+  ],
+  "body": [
+   {
+    "s": "Tuckman's model provides a useful lens for understanding group behaviour."
+   }
+  ],
+  "old": 45
+ },
+ {
+  "m": 1,
+  "h": "5. Experiential Learning",
+  "body": [
+   {
+    "s": "Champions League follows an experiential learning approach. Participants should not merely complete an activity. They should have opportunities to reflect on what happened, develop useful insights and consider how to apply those insights."
+   }
+  ],
+  "old": 46
+ },
+ {
+  "m": 1,
+  "h": "5.1 Kolb's Experiential Learning Cycle",
+  "body": [
+   {
+    "img": [
+     4
+    ]
+   },
+   {
+    "s": "Kolb's Experiential Learning Cycle (Applied)"
+   },
+   {
+    "s": "This transfer to real life is the point of the cycle. The same loop applies to group projects, CCA training and class responsibilities: try something, notice what happened, draw a lesson from it, and test a better approach next time. During the debrief, help participants name exactly where they will use what they learnt, so the transfer is deliberate rather than left to chance."
+   }
+  ],
+  "old": 47
+ },
+ {
+  "m": 1,
+  "h": "Practical Application",
+  "body": [
+   {
+    "s": "Facilitators should allow participants to go through these processes naturally."
+   },
+   {
+    "s": "Not every station requires a formal debrief. Short moments of reflection can occur when a team struggles, changes strategy or finishes a challenge."
+   },
+   {
+    "s": "The closing SAT debrief provides a more structured opportunity to consolidate the learning."
+   }
+  ],
+  "old": 48
+ },
+ {
+  "m": 1,
+  "h": "Practical Application",
+  "q": "Conflict over roles and leadership is typical of:",
+  "o": [
+   "Forming.",
+   "Storming.",
+   "Norming.",
+   "Performing."
+  ],
+  "c": 1,
+  "x": "Teams often challenge roles and authority during storming.",
+  "id": "Q10",
+  "old": 49
+ },
+ {
+  "m": 1,
+  "h": "Practical Application",
+  "q": "Kolb stage where students conclude clearer roles improve performance:",
+  "o": [
+   "Concrete Experience.",
+   "Reflective Observation.",
+   "Abstract Conceptualisation.",
+   "Active Experimentation."
+  ],
+  "c": 2,
+  "x": "Turning a reflection into a general principle is abstract conceptualisation.",
+  "id": "Q11",
+  "old": 50
+ }
+]

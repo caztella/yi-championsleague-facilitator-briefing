@@ -1,0 +1,647 @@
+[
+ {
+  "m": 3,
+  "h": "16. Transitioning From Competition to Reflection",
+  "body": [
+   {
+    "s": "At the end of gameplay, facilitators should help participants transition from competition to reflection."
+   },
+   {
+    "s": "This may involve:"
+   },
+   {
+    "s": "Allowing participants to settle down",
+    "b": 1
+   },
+   {
+    "s": "Acknowledging the effort displayed",
+    "b": 1
+   },
+   {
+    "s": "Reminding participants that the focus extends beyond winning",
+    "b": 1
+   },
+   {
+    "s": "Inviting them to recall significant experiences",
+    "b": 1
+   },
+   {
+    "s": "Preparing participants for the SAT debrief",
+    "b": 1
+   },
+   {
+    "s": "Avoid allowing final rankings to dominate the reflection."
+   },
+   {
+    "s": "Teams that did not perform well may still have experienced valuable learning."
+   }
+  ],
+  "old": 109
+ },
+ {
+  "m": 3,
+  "h": "17. SAT Debrief Framework",
+  "body": [
+   {
+    "img": [
+     5
+    ]
+   },
+   {
+    "s": "The SAT debrief framework."
+   }
+  ],
+  "old": 111
+ },
+ {
+  "m": 3,
+  "h": "17.1 SHARE: What Happened?",
+  "body": [
+   {
+    "s": "Help participants <b>describe their experiences.</b>"
+   },
+   {
+    "s": "Questions may include:"
+   },
+   {
+    "s": "Which challenge stood out most?",
+    "b": 1
+   },
+   {
+    "s": "What happened during that challenge?",
+    "b": 1
+   },
+   {
+    "s": "What did your team do?",
+    "b": 1
+   },
+   {
+    "s": "What difficulties emerged?",
+    "b": 1
+   },
+   {
+    "s": "How did teammates respond?",
+    "b": 1
+   },
+   {
+    "s": "Use specific facilitator observations to ground the discussion."
+   }
+  ],
+  "old": 112
+ },
+ {
+  "m": 3,
+  "h": "17.2 ANALYSE: Why Did It Happen?",
+  "body": [
+   {
+    "s": "Explore the causes, emotions and behaviours behind the experience."
+   },
+   {
+    "s": "Questions may include:"
+   },
+   {
+    "s": "Why did your team adopt that strategy?",
+    "b": 1
+   },
+   {
+    "s": "What influenced your decisions?",
+    "b": 1
+   },
+   {
+    "s": "How did communication affect the outcome?",
+    "b": 1
+   },
+   {
+    "s": "What emotions emerged when something failed?",
+    "b": 1
+   },
+   {
+    "s": "Why did some approaches work better than others?",
+    "b": 1
+   },
+   {
+    "s": "What role did different team members play?",
+    "b": 1
+   },
+   {
+    "s": "Encourage participants to explore different interpretations rather than immediately supplying the facilitator's explanation."
+   }
+  ],
+  "old": 114
+ },
+ {
+  "m": 3,
+  "h": "17.3 TRANSFER: What Can We Learn and Apply?",
+  "body": [
+   {
+    "s": "Connect learning to future situations."
+   },
+   {
+    "s": "Questions may include:"
+   },
+   {
+    "s": "What have you learnt about working with others?",
+    "b": 1
+   },
+   {
+    "s": "What would you do differently next time?",
+    "b": 1
+   },
+   {
+    "s": "How could this apply to another group situation?",
+    "b": 1
+   },
+   {
+    "s": "What behaviour should your team continue?",
+    "b": 1
+   },
+   {
+    "s": "What practical action could you take after today?",
+    "b": 1
+   },
+   {
+    "s": "The Transfer stage should align with the objectives from the programme-specific outline."
+   }
+  ],
+  "old": 116
+ },
+ {
+  "m": 3,
+  "h": "17.3 TRANSFER: What Can We Learn and Apply?",
+  "q": "SAT order:",
+  "o": [
+   "Share, Analyse, Transfer.",
+   "Analyse, Share, Transfer.",
+   "Transfer, Share, Analyse.",
+   "Share, Transfer, Analyse."
+  ],
+  "c": 0,
+  "x": "Start with what happened, explore why, then apply the lesson.",
+  "id": "Q25",
+  "old": 118
+ },
+ {
+  "m": 3,
+  "h": "17.3 TRANSFER: What Can We Learn and Apply?",
+  "q": "Which prompt invites transfer?",
+  "o": [
+   "What happened first?",
+   "Where will you use this next?",
+   "Who finished last?"
+  ],
+  "c": 1,
+  "x": "Where will you use this next?.",
+  "id": "Q26",
+  "old": 119
+ },
+ {
+  "m": 3,
+  "h": "18.1 Use Real Observations",
+  "body": [
+   {
+    "s": "Instead of asking generic questions alone, refer to observed events."
+   },
+   {
+    "s": "For example:"
+   },
+   {
+    "s": "\"During the tower activity, I noticed your team changed its approach after the first structure collapsed. What happened?\""
+   },
+   {
+    "s": "Allow participants to interpret the event before sharing your own interpretation."
+   }
+  ],
+  "old": 121
+ },
+ {
+  "m": 3,
+  "h": "18.2 Avoid Leading Questions",
+  "body": [
+   {
+    "s": "Avoid asking questions designed to force a predetermined answer."
+   },
+   {
+    "s": "Instead of:"
+   },
+   {
+    "s": "\"Don't you think your team failed because you lacked communication?\""
+   },
+   {
+    "s": "Ask:"
+   },
+   {
+    "s": "\"What do you think contributed to the outcome?\""
+   }
+  ],
+  "old": 122
+ },
+ {
+  "m": 3,
+  "h": "18.3 Include Different Perspectives",
+  "body": [
+   {
+    "s": "Encourage quieter participants to contribute without forcing uncomfortable public disclosures."
+   },
+   {
+    "s": "Ask open questions and allow participants time to think."
+   }
+  ],
+  "old": 123
+ },
+ {
+  "m": 3,
+  "h": "18.4 Connect Experiences to Learning Objectives",
+  "body": [
+   {
+    "s": "Use the programme-specific objectives to determine which experiences are most worth exploring."
+   },
+   {
+    "s": "Not every station needs to be discussed."
+   },
+   {
+    "s": "Focus on a few rich examples rather than attempting to extract a lesson from every activity."
+   }
+  ],
+  "old": 124
+ },
+ {
+  "m": 3,
+  "h": "18.5 End With Action",
+  "body": [
+   {
+    "s": "A useful debrief should leave participants with something they can apply."
+   },
+   {
+    "s": "Encourage specific, realistic commitments rather than vague statements."
+   }
+  ],
+  "old": 125
+ },
+ {
+  "m": 3,
+  "h": "18.6 Debrief Techniques",
+  "body": [
+   {
+    "s": "Do not go one by one asking students for their answers. Going around the circle is slow, repetitive and boring, and the last students have nothing new to say. Use techniques that let everyone think and talk at the same time, then harvest a few responses."
+   },
+   {
+    "s": "Think-pair-share:"
+   },
+   {
+    "s": "Students think about the question on their own first",
+    "b": 1
+   },
+   {
+    "s": "They talk to the person next to them",
+    "b": 1
+   },
+   {
+    "s": "Pairs then share what they talked about with everybody",
+    "b": 1
+   },
+   {
+    "s": "In a group of 10, only 5 pairs share instead of 10 individuals",
+    "b": 1
+   },
+   {
+    "s": "Pair to quad:"
+   },
+   {
+    "s": "For larger groups, each pair joins another pair after the pair share",
+    "b": 1
+   },
+   {
+    "s": "The group of 4 summarises what they talked about and shares one response",
+    "b": 1
+   },
+   {
+    "s": "Write it down:"
+   },
+   {
+    "s": "Writing on a piece of paper",
+    "b": 1
+   },
+   {
+    "s": "Post-it notes, one idea per note, stuck up for everyone to see",
+    "b": 1
+   },
+   {
+    "s": "Whiteboard, if one is available",
+    "b": 1
+   },
+   {
+    "s": "Easy Assist",
+    "b": 1
+   },
+   {
+    "s": "Grouping techniques:"
+   },
+   {
+    "s": "Ask for one response from the girls and one response from the boys",
+    "b": 1
+   },
+   {
+    "s": "Ask for one response from the left side of the group and one from the right side",
+    "b": 1
+   },
+   {
+    "s": "Use any random groups you can come up with",
+    "b": 1
+   },
+   {
+    "s": "Build on responses:"
+   },
+   {
+    "s": "After a response, ask what everyone else thinks",
+    "b": 1
+   },
+   {
+    "s": "Ask whether they agree or disagree, and why",
+    "b": 1
+   },
+   {
+    "s": "These techniques keep the debrief moving and stop it from becoming boring. Vary them across the debrief instead of using the same one every time."
+   }
+  ],
+  "old": 126
+ },
+ {
+  "m": 3,
+  "h": "18.6 Debrief Techniques",
+  "q": "Best way to hear from a group of 10:",
+  "o": [
+   "Go one by one.",
+   "Only ask leaders.",
+   "Think-pair-share, 5 pairs share.",
+   "Skip sharing."
+  ],
+  "c": 2,
+  "x": "Pairs give everyone a chance to speak before reporting back.",
+  "id": "Q27",
+  "old": 130
+ },
+ {
+  "m": 3,
+  "h": "18.6 Debrief Techniques",
+  "q": "A leading question is:",
+  "o": [
+   "What happened there?",
+   "What contributed to the outcome?",
+   "What would you change?",
+   "Don't you think you failed because of communication?"
+  ],
+  "c": 3,
+  "x": "The question suggests a cause before students can identify one.",
+  "id": "Q28",
+  "old": 131
+ },
+ {
+  "m": 3,
+  "h": "19. Facilitator Observations",
+  "body": [
+   {
+    "s": "Your observations are the raw material of the debrief. What you notice while teams play, about the stations and about group dynamics, is what you draw on to help students make sense of their experience afterwards. Observe with the debrief in mind."
+   },
+   {
+    "s": "Facilitator observations serve two purposes:"
+   },
+   {
+    "s": "Supporting participant learning through debriefing",
+    "b": 1
+   },
+   {
+    "s": "Improving the design and delivery of future programmes",
+    "b": 1
+   },
+   {
+    "s": "Facilitators are expected to record observations relevant to both purposes."
+   },
+   {
+    "s": "What to look for while teams play:"
+   },
+   {
+    "s": "<b>Initiative:</b> who steps forward?",
+    "b": 1
+   },
+   {
+    "s": "<b>Communication:</b> are they listening and explaining clearly?",
+    "b": 1
+   },
+   {
+    "s": "<b>Participation:</b> is everyone involved?",
+    "b": 1
+   },
+   {
+    "s": "<b>Strengths:</b> do they recognise who is good at what?",
+    "b": 1
+   },
+   {
+    "s": "<b>Resilience:</b> do they give up or keep trying?",
+    "b": 1
+   },
+   {
+    "s": "<b>Adaptability:</b> do they change their strategy?",
+    "b": 1
+   },
+   {
+    "s": "<b>Encouragement:</b> do they support or blame one another?",
+    "b": 1
+   },
+   {
+    "s": "<b>Integrity:</b> do they follow the rules even when competing?",
+    "b": 1
+   },
+   {
+    "s": "<b>Leadership:</b> does leadership shift depending on the challenge?",
+    "b": 1
+   }
+  ],
+  "old": 132
+ },
+ {
+  "m": 3,
+  "h": "Leadership Challenge Practices",
+  "body": [
+   {
+    "s": "Some observation pointers for The Leadership Challenge when preparing for the debrief."
+   },
+   {
+    "s": "<b>Model the Way</b>"
+   },
+   {
+    "s": "Who set a personal example for the team?",
+    "b": 1
+   },
+   {
+    "s": "Who followed through on the promises they made?",
+    "b": 1
+   },
+   {
+    "s": "Were any promises broken, and what happened after that?",
+    "b": 1
+   },
+   {
+    "s": "<b>Inspire a Shared Vision</b>"
+   },
+   {
+    "s": "What did success look like for the team?",
+    "b": 1
+   },
+   {
+    "s": "Did the team uphold the norms they set earlier?",
+    "b": 1
+   },
+   {
+    "s": "Was there anybody who did not want to do this station, and what made them want to do it?",
+    "b": 1
+   },
+   {
+    "s": "<b>Challenge the Process</b>"
+   },
+   {
+    "s": "Does it really have to be done this way?",
+    "b": 1
+   },
+   {
+    "s": "Is this the best way to go about it?",
+    "b": 1
+   },
+   {
+    "s": "How did the team overcome functional fixedness?",
+    "b": 1
+   },
+   {
+    "s": "<b>Enable Others to Act</b>"
+   },
+   {
+    "s": "How did anybody strengthen others through trust?",
+    "b": 1
+   },
+   {
+    "s": "Who made it easier for others to contribute?",
+    "b": 1
+   },
+   {
+    "s": "Whose ideas were listened to, and whose were not?",
+    "b": 1
+   },
+   {
+    "s": "<b>Encourage the Heart</b>"
+   },
+   {
+    "s": "What kind of encouragements were given?",
+    "b": 1
+   },
+   {
+    "s": "Were the encouragements effective?",
+    "b": 1
+   },
+   {
+    "s": "Who recognised the contributions of others?",
+    "b": 1
+   }
+  ],
+  "old": 134
+ },
+ {
+  "m": 3,
+  "h": "Station Effectiveness",
+  "body": [
+   {
+    "s": "Consider:"
+   },
+   {
+    "s": "Which stations attracted the most attempts?",
+    "b": 1
+   },
+   {
+    "s": "Which stations were underutilised?",
+    "b": 1
+   },
+   {
+    "s": "Were any challenges too easy or too difficult?",
+    "b": 1
+   },
+   {
+    "s": "Did participants understand the instructions?",
+    "b": 1
+   },
+   {
+    "s": "Were the scoring rules appropriate?",
+    "b": 1
+   },
+   {
+    "s": "Were any stations especially effective at generating meaningful group interactions?",
+    "b": 1
+   },
+   {
+    "s": "Did equipment or reset procedures create problems?",
+    "b": 1
+   }
+  ],
+  "old": 139
+ },
+ {
+  "m": 3,
+  "h": "Group Dynamics and Learning",
+  "body": [
+   {
+    "s": "Consider:"
+   },
+   {
+    "s": "What patterns of communication emerged?",
+    "b": 1
+   },
+   {
+    "s": "How did participants respond to disagreements?",
+    "b": 1
+   },
+   {
+    "s": "Were quieter participants included?",
+    "b": 1
+   },
+   {
+    "s": "Did teams improve their strategies?",
+    "b": 1
+   },
+   {
+    "s": "Which challenges created rich debrief opportunities?",
+    "b": 1
+   },
+   {
+    "s": "Did any activities generate unintended negative dynamics?",
+    "b": 1
+   }
+  ],
+  "old": 141
+ },
+ {
+  "m": 3,
+  "h": "Group Dynamics and Learning",
+  "q": "Observations are mainly for:",
+  "o": [
+   "Raw material for the debrief.",
+   "Grading students.",
+   "The score sheet.",
+   "Parents."
+  ],
+  "c": 0,
+  "x": "Use specific moments to help students reflect.",
+  "id": "Q29",
+  "old": 143
+ },
+ {
+  "m": 3,
+  "h": "Group Dynamics and Learning",
+  "q": "What makes a useful observation?",
+  "o": [
+   "A personality label",
+   "A guess about motivation",
+   "A specific action you witnessed"
+  ],
+  "c": 2,
+  "x": "A specific action you witnessed.",
+  "id": "Q30",
+  "old": 144
+ }
+]

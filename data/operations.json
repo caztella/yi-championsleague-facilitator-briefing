@@ -1,0 +1,154 @@
+[
+ {
+  "m": 5,
+  "h": "20. Operational Delivery",
+  "body": [
+   {
+    "s": "After every programme, facilitators submit an after-action review, or AAR. The AAR exists for two reasons: to improve the programme itself, and to improve how we execute it. Programme improvement means better stations, instructions, scoring and debrief design. Execution improvement means better setup, manpower, timing, safety and facilitator support on the day. Honest, specific AARs are how each run of Champions League gets better than the last."
+   },
+   {
+    "s": "Consider:"
+   },
+   {
+    "s": "Was the equipment sufficient?",
+    "b": 1
+   },
+   {
+    "s": "Were the stations practical to administer without station masters?",
+    "b": 1
+   },
+   {
+    "s": "Were any locations problematic?",
+    "b": 1
+   },
+   {
+    "s": "Did facilitators require additional support?",
+    "b": 1
+   },
+   {
+    "s": "Were any safety concerns identified?",
+    "b": 1
+   },
+   {
+    "s": "What could be improved in station setup or instructions?",
+    "b": 1
+   }
+  ],
+  "old": 168
+ },
+ {
+  "m": 5,
+  "h": "Final Facilitator Reminders",
+  "body": [
+   {
+    "s": "Champions League is more than a competition."
+   },
+   {
+    "s": "The points and challenges create motivation, but the learning comes from the decisions, interactions, difficulties and reflections that occur throughout the experience."
+   },
+   {
+    "s": "Remember:"
+   },
+   {
+    "s": "Read the programme-specific outline before this briefing",
+    "b": 1
+   },
+   {
+    "s": "Build rapport before expecting effective collaboration",
+    "b": 1
+   },
+   {
+    "s": "Establish a welcoming, inclusive environment",
+    "b": 1
+   },
+   {
+    "s": "Allow participants freedom within clear boundaries",
+    "b": 1
+   },
+   {
+    "s": "Let teams make their own strategic decisions",
+    "b": 1
+   },
+   {
+    "s": "Avoid solving challenges for participants",
+    "b": 1
+   },
+   {
+    "s": "Apply scoring rules consistently",
+    "b": 1
+   },
+   {
+    "s": "Balance enjoyment, fairness and learning",
+    "b": 1
+   },
+   {
+    "s": "Prioritise safety",
+    "b": 1
+   },
+   {
+    "s": "Observe and record meaningful group behaviours",
+    "b": 1
+   },
+   {
+    "s": "Use SAT to help participants make sense of their experiences",
+    "b": 1
+   },
+   {
+    "s": "Contribute operational and learning observations to the AAR",
+    "b": 1
+   },
+   {
+    "s": "<b>Brief → Prompt → Observe → Debrief</b>"
+   },
+   {
+    "s": "Keep the games fun and do not over-guide. Let students struggle a little, prompt them to think better, and make sure the competition stays safe and fair. Most importantly, observe what happens so you can use real examples during the debrief."
+   },
+   {
+    "s": "<b>Our responsibility is not simply to help participants complete challenges. It is to create experiences through which participants can discover, reflect and grow.</b>"
+   }
+  ],
+  "old": 170
+ },
+ {
+  "m": 5,
+  "h": "Before the event",
+  "old": 173,
+  "body": [
+   {
+    "s": "<b>Event-Specific Briefing</b>"
+   },
+   {
+    "s": "All event-specific objectives, timings, scoring values, locations, equipment quantities, staffing assignments and emergency arrangements should be communicated in a separate programme briefing."
+   }
+  ]
+ },
+ {
+  "m": 5,
+  "h": "Final Facilitator Reminders",
+  "q": "The AAR exists to:",
+  "o": [
+   "Improve the programme and its execution.",
+   "Blame facilitators.",
+   "Fill time.",
+   "Rank teams."
+  ],
+  "c": 0,
+  "x": "The review identifies what to keep and what to improve.",
+  "id": "Q37",
+  "old": 174
+ },
+ {
+  "m": 5,
+  "h": "Final Facilitator Reminders",
+  "q": "What should you bring to the AAR?",
+  "o": [
+   "Only winning scores",
+   "Operational and learning observations",
+   "Only attendance"
+  ],
+  "c": 1,
+  "x": "Operational and learning observations.",
+  "id": "Q38",
+  "old": 175
+ }
+]

@@ -1,0 +1,195 @@
+[
+ {
+  "m": 6,
+  "station": "Station 8: Build It High: Jenga Tower",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Participants construct Jenga towers with every brick placed vertically, not flat on the surface",
+    "b": 1
+   },
+   {
+    "s": "Each tower needs at least 7 vertical levels",
+    "b": 1
+   },
+   {
+    "s": "The number of towers differs by programme",
+    "b": 1
+   },
+   {
+    "s": "The towers must remain standing independently",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record valid completed towers",
+    "b": 1
+   },
+   {
+    "img": [
+     14
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 8: Build It High: Jenga Tower",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Jenga blocks",
+    "b": 1
+   },
+   {
+    "s": "Stable surface",
+    "b": 1
+   },
+   {
+    "img": [
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Take down all towers carefully",
+    "b": 1
+   },
+   {
+    "s": "Collect and count the Jenga blocks",
+    "b": 1
+   },
+   {
+    "s": "Stack the blocks ready for the next team",
+    "b": 1
+   },
+   {
+    "s": "Check the surface is clear and stable",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 8: Build It High: Jenga Tower",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> As a team, you need to construct XXX Jenga towers. Every brick must be placed vertically, not flat. Each tower needs at least 7 vertical levels and must remain standing on its own to count. The fastest time to complete XXX standing towers earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> As a team, you need to construct as many Jenga towers as you can within XXX minutes. Every brick must be placed vertically, not flat. Each tower needs at least 7 vertical levels and must remain standing on its own to count. The team with the most standing towers within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Supporting towers during verification",
+    "b": 1
+   },
+   {
+    "s": "Incomplete levels",
+    "b": 1
+   },
+   {
+    "s": "Damaging blocks",
+    "b": 1
+   },
+   {
+    "s": "Interference with other teams",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 8: Build It High: Jenga Tower",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Precision versus speed</b>"
+   },
+   {
+    "s": "Does the team prioritise speed or stability?",
+    "b": 1
+   },
+   {
+    "s": "What happens when it rushes?",
+    "b": 1
+   },
+   {
+    "s": "<b>Quality control</b>"
+   },
+   {
+    "s": "Does someone check the structure before moving on?",
+    "b": 1
+   },
+   {
+    "s": "<b>Trust</b>"
+   },
+   {
+    "s": "Are members comfortable allowing others to build?",
+    "b": 1
+   },
+   {
+    "s": "<b>Coordination</b>"
+   },
+   {
+    "s": "Can several smaller groups work towards one overall goal?",
+    "b": 1
+   },
+   {
+    "s": "<b>Responsibility</b>"
+   },
+   {
+    "s": "How does the team respond when one person's action causes a collapse?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "How should bricks stand?",
+  "o": [
+   "Flat",
+   "Vertically",
+   "Alternating flat and upright"
+  ],
+  "c": 1,
+  "x": "Vertically.",
+  "id": "Q53",
+  "station": "Station 8: Build It High: Jenga Tower",
+  "old": 273
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "A player steadies a tower as you check it. What is wrong?",
+  "o": [
+   "It needs two supporters",
+   "Nothing once time stops",
+   "It must stand unsupported"
+  ],
+  "c": 2,
+  "x": "It must stand unsupported.",
+  "id": "Q54",
+  "station": "Station 8: Build It High: Jenga Tower",
+  "old": 274
+ }
+]

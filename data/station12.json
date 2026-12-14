@@ -1,0 +1,187 @@
+[
+ {
+  "m": 6,
+  "station": "Station 12: Pencil Catch",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Score-based: each person chooses how many pencils to place on the back of their hand",
+    "b": 1
+   },
+   {
+    "s": "Toss the pencils into the air and catch all of them on the back of the same hand",
+    "b": 1
+   },
+   {
+    "s": "Each person has 2 tries, and earns no points if they do not catch all their pencils within 2 tries",
+    "b": 1
+   },
+   {
+    "s": "The team score is the sum of every person's successful catch",
+    "b": 1
+   },
+   {
+    "s": "Example: Person 1 catches 5, Person 2 catches 7 and Person 3 catches 50, so the team scores 5 + 7 + 50 = 62",
+    "b": 1
+   },
+   {
+    "s": "Tying pencils together with rubber bands has been seen before and is not disallowed, it is challenging the process",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record each person’s successful catch and the team total, which is the sum of successful catches",
+    "b": 1
+   },
+   {
+    "video": "https://www.youtube.com/watch?v=ArCCfoNbi6I"
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 12: Pencil Catch",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Pencils, enough for each participant to choose their number",
+    "b": 1
+   },
+   {
+    "s": "Clear activity space",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Collect all pencils and count them",
+    "b": 1
+   },
+   {
+    "s": "Replace any broken pencils",
+    "b": 1
+   },
+   {
+    "s": "Clear the activity space",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 12: Pencil Catch",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> Place ten pencils on the back of one hand, toss them into the air, and catch all ten on the back of the same hand. The fastest time for XXX team members to complete a successful catch earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> Each person chooses how many pencils to place on the back of their hand. Toss them into the air and catch all of them on the back of the same hand. Each person has 2 tries. If you do not catch all your pencils within 2 tries, you earn no points. The team score is the sum of every person's successful catch. The team with the highest total within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Using fewer than ten pencils",
+    "b": 1
+   },
+   {
+    "s": "Receiving physical assistance",
+    "b": 1
+   },
+   {
+    "s": "Miscounting attempts",
+    "b": 1
+   },
+   {
+    "s": "False completion claims",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 12: Pencil Catch",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Persistence</b>"
+   },
+   {
+    "s": "Do participants keep trying after repeated failures?",
+    "b": 1
+   },
+   {
+    "s": "<b>Self-regulation</b>"
+   },
+   {
+    "s": "How do they respond to frustration?",
+    "b": 1
+   },
+   {
+    "s": "<b>Peer support</b>"
+   },
+   {
+    "s": "Do teammates encourage or coach one another?",
+    "b": 1
+   },
+   {
+    "s": "<b>Growth orientation</b>"
+   },
+   {
+    "s": "Do participants change techniques when their first approach fails?",
+    "b": 1
+   },
+   {
+    "s": "<b>Individual versus group achievement</b>"
+   },
+   {
+    "s": "Does the team value everyone's progress or only its strongest performers?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "Where do the pencils land?",
+  "o": [
+   "Back of the same hand",
+   "Opposite palm",
+   "Either hand"
+  ],
+  "c": 0,
+  "x": "Back of the same hand.",
+  "id": "Q61",
+  "station": "Station 12: Pencil Catch",
+  "old": 318
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "Both attempts fail in score mode. What does that player earn?",
+  "o": [
+   "Half the pencils",
+   "Zero for that player",
+   "Another try"
+  ],
+  "c": 1,
+  "x": "Zero for that player.",
+  "id": "Q62",
+  "station": "Station 12: Pencil Catch",
+  "old": 319
+ }
+]

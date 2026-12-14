@@ -1,0 +1,184 @@
+[
+ {
+  "m": 6,
+  "station": "Station 7: Tower Up: Giant Cup Pyramid",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Participants build the assigned number of cup pyramids, each pyramid 10 levels",
+    "b": 1
+   },
+   {
+    "s": "The pyramids must stand independently for the specified verification period",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record correctly completed and stable pyramids",
+    "b": 1
+   },
+   {
+    "img": [
+     13
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 7: Tower Up: Giant Cup Pyramid",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Sufficient cups",
+    "b": 1
+   },
+   {
+    "s": "Stable construction area",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Take down all pyramids",
+    "b": 1
+   },
+   {
+    "s": "Collect and count the cups",
+    "b": 1
+   },
+   {
+    "s": "Stack the cups neatly in the construction area",
+    "b": 1
+   },
+   {
+    "s": "Check the construction area is clear and stable",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 7: Tower Up: Giant Cup Pyramid",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> As a team, you need to build XXX cup pyramids of 10 levels each. Each pyramid must stand on its own to count. The fastest time to complete XXX standing pyramids earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> As a team, you need to build as many cup pyramids of 10 levels each as you can within XXX minutes. Each pyramid must stand on its own to count. The team with the most standing pyramids within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Supporting structures during verification",
+    "b": 1
+   },
+   {
+    "s": "Incorrect pyramid arrangement",
+    "b": 1
+   },
+   {
+    "s": "Damaging or throwing cups",
+    "b": 1
+   },
+   {
+    "s": "Unsafe crowding around towers",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 7: Tower Up: Giant Cup Pyramid",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Role allocation</b>"
+   },
+   {
+    "s": "Does the group divide construction responsibilities?",
+    "b": 1
+   },
+   {
+    "s": "<b>Planning</b>"
+   },
+   {
+    "s": "Does the team decide on a method before building?",
+    "b": 1
+   },
+   {
+    "s": "<b>Communication</b>"
+   },
+   {
+    "s": "Are instructions clear or conflicting?",
+    "b": 1
+   },
+   {
+    "s": "<b>Coordination</b>"
+   },
+   {
+    "s": "How do multiple builders work without interfering with one another?",
+    "b": 1
+   },
+   {
+    "s": "<b>Response to setbacks</b>"
+   },
+   {
+    "s": "What happens when a pyramid collapses?",
+    "b": 1
+   },
+   {
+    "s": "<b>Leadership</b>"
+   },
+   {
+    "s": "Does leadership shift when a new approach is needed?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "How many levels per pyramid?",
+  "o": [
+   "Five",
+   "Eight",
+   "Ten"
+  ],
+  "c": 2,
+  "x": "Ten.",
+  "id": "Q51",
+  "station": "Station 7: Tower Up: Giant Cup Pyramid",
+  "old": 262
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "A player holds the pyramid for inspection. What do you flag?",
+  "o": [
+   "Support during verification",
+   "A missing cup",
+   "Nothing"
+  ],
+  "c": 0,
+  "x": "Support during verification.",
+  "id": "Q52",
+  "station": "Station 7: Tower Up: Giant Cup Pyramid",
+  "old": 263
+ }
+]

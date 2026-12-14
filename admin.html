@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YI · Training results</title>
+<style>body{font:16px/1.5 system-ui;color:#133f40;max-width:1100px;margin:5vh auto;padding:18px}input,select,button{font:inherit;color:inherit;padding:10px;background:white;border:1px solid #8abcb8;border-radius:9px;margin:4px}button{cursor:pointer;color:#00716d;font-weight:650}div{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:12px;border-bottom:1px solid #c9dfdb}th{background:#e3f8f3}summary{cursor:pointer;font-weight:bold;padding:15px 0}section{background:#effaf7;padding:18px}h1{line-height:1.15}</style>
+Youth Inspired Consulting / Champions League<h1>Facilitator results</h1>
+<input id="query" placeholder="Find a facilitator" oninput="show()"><select id="filter" onchange="show()"><option>All facilitators</option><option>Cleared</option><option>Needs review</option></select><button onclick="downloadCSV()">Export attempts</button>
+<p id="count">Loading…</p><div><table><thead><tr><th>Name<th>Best<th>Latest<th>Attempts<th>Last completed (SG)<th>Status</tr></thead><tbody id="rows"></tbody></table></div><div id="detail"></div>
+<script>
+let data=[],people=[]
+const $=id=>document.getElementById(id),safe=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;'),time=d=>new Date(d).toLocaleString('en-SG',{timeZone:'Asia/Singapore'}),modules=['Start','Role','Play','Debrief','Safety','Operations','Stations','Lead']
+async function load(){
+ try{let page;do{page=await(await fetch('/admin/data?before='+(data.at(-1)?.id||''))).json();data.push(...page)}while(page.length===100);show()}catch{$('count').textContent='Could not load results. Refresh to retry.'}
+}
+function show(){
+ $('detail').innerHTML=''
+ people=Object.values(Object.groupBy(data,r=>r.name.toLowerCase().trim().replace(/\s+/g,' '))).filter(a=>a[0].name.toLowerCase().includes($('query').value.trim().toLowerCase())&&(!$('filter').selectedIndex||$('filter').selectedIndex===(a.some(x=>x.score===100)?1:2)))
+ $('count').textContent=people.length+' facilitators · Clearance uses the best score. Select a name for history.'
+ $('rows').innerHTML=people.map((a,i)=>{let r=a[0],best=Math.max(...a.map(x=>x.score));return '<tr><td><button onclick="detailsFor('+i+')">'+safe(r.name)+'</button><td>'+best+'<td>'+r.score+'<td>'+a.length+'<td>'+time(r.date)+'<td>'+(best===100?'Cleared':'Needs review')+'</tr>'}).join('')
+}
+function detailsFor(i){
+ $('detail').innerHTML='<h2>'+safe(people[i][0].name)+'</h2>'+people[i].map((r,j)=>'<details '+(!j?'open':'')+'><summary>Attempt '+r.number+' · '+time(r.date)+' · '+r.score+'/100</summary><section>'+safe(r.contact)+' · '+r.seconds+' seconds'+Object.entries(JSON.parse(r.modules)).map(([k,v])=>'<h3>'+modules[k]+' · '+v.correct+'/'+v.total+'</h3>'+JSON.parse(r.wrong).filter(w=>w.module==k).map(w=>'<p>'+safe(w.section)+'<br><b>'+safe(w.q)+'</b><br>Selected · '+safe(w.chosen)+'<br>Correct · '+safe(w.correct)+'<br>'+safe(w.why)+'</p>').join('')).join('')+'</section></details>').join('')
+ $('detail').scrollIntoView()
+}
+function downloadCSV(){const csv=[['Name','Contact','Attempt','UTC','Seconds','Score','Cleared','Module results','Missed questions'],...people.flat().map(r=>[r.name,r.contact,r.number,r.date,r.seconds,r.score,r.score===100,r.modules,r.wrong])].map(row=>row.map(v=>'"'+(/^\s*[=+@-]/.test(v)?"'":'')+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv'}));a.download='champions-results.csv';a.click();URL.revokeObjectURL(a.href)}
+load()
+</script></html>

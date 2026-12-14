@@ -1,0 +1,181 @@
+[
+ {
+  "m": 6,
+  "station": "Station 9: Catch the Flow: Circle Ball Pass",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Participants begin with a ball in the right hand",
+    "b": 1
+   },
+   {
+    "s": "On a shared signal, everyone tosses towards the person on their right and catches the incoming ball with the left hand",
+    "b": 1
+   },
+   {
+    "s": "A dropped ball does not restart the count, it just does not earn anything",
+    "b": 1
+   },
+   {
+    "s": "Count successful passes until the target is reached or time ends",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record successful passes or completion outcome",
+    "b": 1
+   },
+   {
+    "img": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 9: Catch the Flow: Circle Ball Pass",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "One coloured ball per participant",
+    "b": 1
+   },
+   {
+    "s": "Sufficient open space for a circle",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Collect all balls and count them",
+    "b": 1
+   },
+   {
+    "s": "Hand one ball to each participant in the next team",
+    "b": 1
+   },
+   {
+    "s": "Reset the round count to zero",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 9: Catch the Flow: Circle Ball Pass",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> Stand in a circle with a ball in your right hand. On the signal, toss your ball to the person on your right and catch the incoming ball with your left hand. A dropped ball does not restart the count, it just does not earn anything. The fastest time to complete XXX successful passes earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> Stand in a circle with a ball in your right hand. On the signal, toss your ball to the person on your right and catch the incoming ball with your left hand. A dropped ball does not restart the count, it just does not earn anything. The team with the most successful passes within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Incorrect passing direction",
+    "b": 1
+   },
+   {
+    "s": "Missed catches",
+    "b": 1
+   },
+   {
+    "s": "Unsafe throws",
+    "b": 1
+   },
+   {
+    "s": "Claiming success despite a dropped ball",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 9: Catch the Flow: Circle Ball Pass",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Collective responsibility</b>"
+   },
+   {
+    "s": "Does the team recognise that everyone affects the outcome?",
+    "b": 1
+   },
+   {
+    "s": "<b>Coordination</b>"
+   },
+   {
+    "s": "Is there a clear shared rhythm?",
+    "b": 1
+   },
+   {
+    "s": "<b>Accountability</b>"
+   },
+   {
+    "s": "How do participants respond when someone drops a ball?",
+    "b": 1
+   },
+   {
+    "s": "<b>Psychological safety</b>"
+   },
+   {
+    "s": "Are mistakes treated as learning opportunities or reasons for blame?",
+    "b": 1
+   },
+   {
+    "s": "<b>Encouragement</b>"
+   },
+   {
+    "s": "Does the group maintain morale after repeated restarts?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "Which hands toss and catch?",
+  "o": [
+   "Toss right, catch left",
+   "Toss left, catch right",
+   "Either hand"
+  ],
+  "c": 0,
+  "x": "Toss right, catch left.",
+  "id": "Q55",
+  "station": "Station 9: Catch the Flow: Circle Ball Pass",
+  "old": 284
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "One ball drops. What happens?",
+  "o": [
+   "Restart the count",
+   "No point for that pass, continue",
+   "End the attempt"
+  ],
+  "c": 1,
+  "x": "No point for that pass, continue.",
+  "id": "Q56",
+  "station": "Station 9: Catch the Flow: Circle Ball Pass",
+  "old": 285
+ }
+]

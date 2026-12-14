@@ -1,0 +1,251 @@
+[
+ {
+  "m": 6,
+  "station": "Station 4: Key Punch",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Cards numbered 1 to 30 start face down in the playing area",
+    "b": 1
+   },
+   {
+    "s": "The time starts when the team turns the cards over",
+    "b": 1
+   },
+   {
+    "s": "Participants arrange the cards in order from 1 to 30",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record successful completion, elapsed time and any relevant reverse-sequence bonus",
+    "b": 1
+   },
+   {
+    "img": [
+     9
+    ]
+   },
+   {
+    "title": "Key Punch answer key"
+   },
+   {
+    "table": [
+     [
+      "1. 0!",
+      "2. Pair",
+      "3. ___ little pigs",
+      "4. Bass guitar strings",
+      "5. Olympic rings",
+      "6. Faces on a cube"
+     ],
+     [
+      "7. Largest 1-digit prime number",
+      "8. 2^4 divide 2",
+      "9. Cat lives",
+      "10. Sqrt(100)",
+      "11. Football players after 2 yellow cards",
+      "12. 12*(2/2)"
+     ],
+     [
+      "13. Friday the ____",
+      "14. Sqrt(361) - 5",
+      "15. Someone born in 2011",
+      "16. Sweet ___",
+      "17. 51/3",
+      "18. Golf holes"
+     ],
+     [
+      "19. 18 &lt; ? &lt; 20",
+      "20. Perfect vision",
+      "21. 252/3 - 7*9",
+      "22. Two two",
+      "23. 7^2 - 26",
+      "24. Greek alphabets"
+     ],
+     [
+      "25. Silver Jubilee",
+      "26. English Alphabets",
+      "27. 3^3",
+      "28. Days in February",
+      "29. 87/3",
+      "30. Cube root 27000"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 4: Key Punch",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Thirty numbered clue cards",
+    "b": 1
+   },
+   {
+    "s": "Arrange cards randomly face down in the playing area",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Collect all thirty numbered cards",
+    "b": 1
+   },
+   {
+    "s": "Check all cards are present",
+    "b": 1
+   },
+   {
+    "s": "Arrange the cards randomly face down in the playing area again",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 4: Key Punch",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> As a team, there are cards numbered 1 to 30 face down in the playing area. Arrange the cards in order from 1 to 30 correctly. The time starts when you turn the cards over. If the sequence is wrong, your team restarts from the beginning. The fastest time to complete 1 to 30 earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> As a team, there are cards numbered 1 to 30 face down in the playing area. Arrange the cards in order from 1 to 30 correctly within XXX minutes. The time starts when you turn the cards over. The team that reaches the highest number of correct consecutive cards within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Incorrect sequence",
+    "b": 1
+   },
+   {
+    "s": "Extra hands in the playing area",
+    "b": 1
+   },
+   {
+    "s": "Prohibited verbal communication",
+    "b": 1
+   },
+   {
+    "s": "Failing to restart after an error",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 4: Key Punch",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Planning</b>"
+   },
+   {
+    "s": "Does the team plan before beginning?",
+    "b": 1
+   },
+   {
+    "s": "Do members identify the position of the cards?",
+    "b": 1
+   },
+   {
+    "s": "<b>Non-verbal coordination</b>"
+   },
+   {
+    "s": "How do participants communicate without speaking?",
+    "b": 1
+   },
+   {
+    "s": "Are visual cues or gestures used effectively?",
+    "b": 1
+   },
+   {
+    "s": "<b>Impulse control</b>"
+   },
+   {
+    "s": "Do participants rush before checking the sequence?",
+    "b": 1
+   },
+   {
+    "s": "<b>Adaptability</b>"
+   },
+   {
+    "s": "Does the group learn from mistakes?",
+    "b": 1
+   },
+   {
+    "s": "Does its strategy improve over repeated attempts?",
+    "b": 1
+   },
+   {
+    "s": "<b>Shared understanding</b>"
+   },
+   {
+    "s": "Does everyone understand the plan before starting?",
+    "b": 1
+   },
+   {
+    "s": "<b>Delegation and roles</b>"
+   },
+   {
+    "s": "This is a cognitively intensive game, how are roles and numbers delegated?",
+    "b": 1
+   },
+   {
+    "s": "How does somebody who does not know the answers help?",
+    "b": 1
+   },
+   {
+    "s": "How does the team know who knows what, when some of it is trivia-based?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "When does the timer start?",
+  "o": [
+   "At the first correct match",
+   "After sorting",
+   "When cards are turned over"
+  ],
+  "c": 2,
+  "x": "When cards are turned over.",
+  "id": "Q45",
+  "station": "Station 4: Key Punch",
+  "old": 226
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "The sequence skips 17. What do you flag?",
+  "o": [
+   "Incorrect sequence",
+   "A time bonus",
+   "Nothing if all cards are visible"
+  ],
+  "c": 0,
+  "x": "Incorrect sequence.",
+  "id": "Q46",
+  "station": "Station 4: Key Punch",
+  "old": 227
+ }
+]

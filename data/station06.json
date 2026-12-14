@@ -1,0 +1,203 @@
+[
+ {
+  "m": 6,
+  "station": "Station 6: Ring the Target: Hula Hoop Roll",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Participants stand behind the rolling line and roll hoops towards the 5 target bottles",
+    "b": 1
+   },
+   {
+    "s": "Rolling only, no throwing",
+    "b": 1
+   },
+   {
+    "s": "A hand can only touch the hoop while the participant is behind the line",
+    "b": 1
+   },
+   {
+    "s": "How the hoop is rolled is up to the team, a stopper placed somewhere is allowed",
+    "b": 1
+   },
+   {
+    "s": "A valid result occurs when a hoop fully encircles a target bottle",
+    "b": 1
+   },
+   {
+    "s": "Once a hoop is on a bottle, leave it there and do not take it back",
+    "b": 1
+   },
+   {
+    "s": "10 hoops are provided for 5 bottles",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record successful targets or completion outcome",
+    "b": 1
+   },
+   {
+    "img": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 6: Ring the Target: Hula Hoop Roll",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "10 hula hoops",
+    "b": 1
+   },
+   {
+    "s": "5 weighted bottle targets",
+    "b": 1
+   },
+   {
+    "s": "Marked rolling line",
+    "b": 1
+   },
+   {
+    "img": [
+     11,
+     12
+    ]
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Collect all hula hoops",
+    "b": 1
+   },
+   {
+    "s": "Stand the target bottles back up in position",
+    "b": 1
+   },
+   {
+    "s": "Check the rolling line marking is clear",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 6: Ring the Target: Hula Hoop Roll",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> Stand behind the line. Roll the hula hoop towards the target bottles. Rolling only, no throwing. Your hand can only touch the hoop while you are behind the line. When a hoop lands over a bottle, that bottle is done. Leave the hoop there. You have 10 hoops and you need to hit all 5 bottles. The fastest time to hit all 5 bottles earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> Stand behind the line. Roll the hula hoop towards the target bottles. Rolling only, no throwing. Your hand can only touch the hoop while you are behind the line. When a hoop lands over a bottle, that bottle is done. Leave the hoop there. The team with the most bottles hit within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Crossing the rolling line",
+    "b": 1
+   },
+   {
+    "s": "Moving targets",
+    "b": 1
+   },
+   {
+    "s": "Incorrect claims of successful rings",
+    "b": 1
+   },
+   {
+    "s": "Unsafe equipment handling",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 6: Ring the Target: Hula Hoop Roll",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Learning from feedback</b>"
+   },
+   {
+    "s": "Do participants adjust their technique after unsuccessful attempts?",
+    "b": 1
+   },
+   {
+    "s": "<b>Peer coaching</b>"
+   },
+   {
+    "s": "Do teammates offer practical suggestions?",
+    "b": 1
+   },
+   {
+    "s": "<b>Risk-taking</b>"
+   },
+   {
+    "s": "Are participants willing to experiment with new methods?",
+    "b": 1
+   },
+   {
+    "s": "<b>Participation</b>"
+   },
+   {
+    "s": "Is everyone given an opportunity to try?",
+    "b": 1
+   },
+   {
+    "s": "<b>Emotional regulation</b>"
+   },
+   {
+    "s": "How do participants react to repeated misses?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "How should players send the hoop?",
+  "o": [
+   "Roll from behind the line",
+   "Throw overhand",
+   "Kick it"
+  ],
+  "c": 0,
+  "x": "Roll from behind the line.",
+  "id": "Q49",
+  "station": "Station 6: Ring the Target: Hula Hoop Roll",
+  "old": 251
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "The hoop touches a bottle and falls away. Does it score?",
+  "o": [
+   "Yes, contact counts",
+   "No, it must stay on",
+   "Only for the last bottle"
+  ],
+  "c": 1,
+  "x": "No, it must stay on.",
+  "id": "Q50",
+  "station": "Station 6: Ring the Target: Hula Hoop Roll",
+  "old": 252
+ }
+]

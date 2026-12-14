@@ -1,0 +1,11 @@
+name = "yi-champions-league"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+[assets]
+directory = "./public"
+binding = "ASSETS"
+[[d1_databases]]
+binding = "DB"
+database_name = "yi-champions"
+database_id = "REPLACE_WITH_D1_ID"

@@ -1,0 +1,201 @@
+[
+ {
+  "m": 6,
+  "station": "Station 14: Red, Yellow and Green Bean Sorting",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "This is a non-versus game, each team plays against the clock or the target",
+    "b": 1
+   },
+   {
+    "s": "Participants use chopsticks to separate the coloured beans into the correct bowls and cups",
+    "b": 1
+   },
+   {
+    "s": "Score-based: count how many of the smallest beans are sorted correctly, the smallest bean differs by programme depending on logistics",
+    "b": 1
+   },
+   {
+    "s": "The results must be checked before the score is confirmed",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record completion time or number of smallest beans sorted correctly, and accuracy",
+    "b": 1
+   },
+   {
+    "img": [
+     17
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 14: Red, Yellow and Green Bean Sorting",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Mixed coloured beans",
+    "b": 1
+   },
+   {
+    "s": "Bowls and cups",
+    "b": 1
+   },
+   {
+    "s": "Chopsticks",
+    "b": 1
+   },
+   {
+    "img": [
+     18
+    ]
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Return all beans to the mixed pile and mix them again",
+    "b": 1
+   },
+   {
+    "s": "Empty the bowls and cups",
+    "b": 1
+   },
+   {
+    "s": "Check chopsticks are complete and clean",
+    "b": 1
+   },
+   {
+    "s": "Set out bowls, cups and chopsticks for the next teams",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 14: Red, Yellow and Green Bean Sorting",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> As a team, separate the coloured beans into the correct bowls and cups using chopsticks. The fastest time to complete the sorting correctly earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> As a team, separate the coloured beans into the correct bowls and cups using chopsticks. The team that sorts the most of the smallest beans correctly within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Incorrect counts",
+    "b": 1
+   },
+   {
+    "s": "Excess beans",
+    "b": 1
+   },
+   {
+    "s": "Interfering with the opposing team",
+    "b": 1
+   },
+   {
+    "s": "Misrepresenting completion",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 14: Red, Yellow and Green Bean Sorting",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Speed versus accuracy</b>"
+   },
+   {
+    "s": "Does competition encourage careless mistakes?",
+    "b": 1
+   },
+   {
+    "s": "<b>Role allocation</b>"
+   },
+   {
+    "s": "Does the team divide responsibilities effectively?",
+    "b": 1
+   },
+   {
+    "s": "<b>Coordination</b>"
+   },
+   {
+    "s": "Do teammates work efficiently without interfering with one another?",
+    "b": 1
+   },
+   {
+    "s": "<b>Fairness</b>"
+   },
+   {
+    "s": "How do participants respond to the opponent's performance?",
+    "b": 1
+   },
+   {
+    "s": "<b>Emotional regulation</b>"
+   },
+   {
+    "s": "Does the team remain focused under competitive conditions?",
+    "b": 1
+   },
+   {
+    "s": "<b>Quality assurance</b>"
+   },
+   {
+    "s": "Does anyone take responsibility for checking the result?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "What tool separates the beans?",
+  "o": [
+   "Spoons",
+   "Chopsticks",
+   "Fingers"
+  ],
+  "c": 1,
+  "x": "Chopsticks.",
+  "id": "Q65",
+  "station": "Station 14: Red, Yellow and Green Bean Sorting",
+  "old": 340
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "A team announces its count. What comes next?",
+  "o": [
+   "Accept the number immediately",
+   "Count only the largest beans",
+   "Verify the sorted beans"
+  ],
+  "c": 2,
+  "x": "Verify the sorted beans.",
+  "id": "Q66",
+  "station": "Station 14: Red, Yellow and Green Bean Sorting",
+  "old": 341
+ }
+]

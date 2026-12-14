@@ -1,0 +1,188 @@
+[
+ {
+  "m": 6,
+  "station": "Station 10: Word Rush: Alphabet Scramble",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "The category is fixed as animals, MRT stations or countries, decided by the programme",
+    "b": 1
+   },
+   {
+    "s": "Participants create valid words using the available letters",
+    "b": 1
+   },
+   {
+    "s": "The facilitator verifies spelling, relevance and repeated answers",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record valid words or completed achievement tiers",
+    "b": 1
+   },
+   {
+    "img": [
+     16
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 10: Word Rush: Alphabet Scramble",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Alphabet tiles",
+    "b": 1
+   },
+   {
+    "s": "Category fixed as MRT stations or countries",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Collect all alphabet tiles",
+    "b": 1
+   },
+   {
+    "s": "Check the full set of tiles is present",
+    "b": 1
+   },
+   {
+    "s": "Return letter tiles to the bag",
+    "b": 1
+   },
+   {
+    "s": "Confirm the category for the next team",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 10: Word Rush: Alphabet Scramble",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> As a team, you need to create XXX valid words for the YYY category, using the available letter tiles. Repeated words do not count. The fastest time to complete XXX valid words earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> As a team, you need to create as many valid words as you can within XXX minutes for the YYY category, using the available letter tiles. Repeated words do not count. The team with the most valid words within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Incorrect or repeated words",
+    "b": 1
+   },
+   {
+    "s": "Prohibited phone usage",
+    "b": 1
+   },
+   {
+    "s": "Removing tiles",
+    "b": 1
+   },
+   {
+    "s": "Sharing answers",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 10: Word Rush: Alphabet Scramble",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Divergent thinking</b>"
+   },
+   {
+    "s": "How many ideas does the team generate?",
+    "b": 1
+   },
+   {
+    "s": "<b>Participation</b>"
+   },
+   {
+    "s": "Do only a few members suggest answers?",
+    "b": 1
+   },
+   {
+    "s": "<b>Information sharing</b>"
+   },
+   {
+    "s": "Does the team combine members' ideas?",
+    "b": 1
+   },
+   {
+    "s": "<b>Decision-making</b>"
+   },
+   {
+    "s": "How does it decide which answers to submit?",
+    "b": 1
+   },
+   {
+    "s": "<b>Quality control</b>"
+   },
+   {
+    "s": "Does the team verify spelling and category relevance?",
+    "b": 1
+   },
+   {
+    "s": "<b>Creativity under constraints</b>"
+   },
+   {
+    "s": "How does the group work with limited letters?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "Who sets the category?",
+  "o": [
+   "Each player",
+   "The last team",
+   "The programme"
+  ],
+  "c": 2,
+  "x": "The programme.",
+  "id": "Q57",
+  "station": "Station 10: Word Rush: Alphabet Scramble",
+  "old": 295
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "A team repeats an accepted word. What do you flag?",
+  "o": [
+   "A repeated entry",
+   "A bonus word",
+   "A category change"
+  ],
+  "c": 0,
+  "x": "A repeated entry.",
+  "id": "Q58",
+  "station": "Station 10: Word Rush: Alphabet Scramble",
+  "old": 296
+ }
+]

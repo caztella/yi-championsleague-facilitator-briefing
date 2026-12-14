@@ -1,0 +1,197 @@
+[
+ {
+  "m": 6,
+  "station": "Station 1: Power Through: Team Push-Ups",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Participants work together to complete a collective push-up target",
+    "b": 1
+   },
+   {
+    "s": "They may distribute repetitions among members",
+    "b": 1
+   },
+   {
+    "s": "Definitions of a push up is fluid. Allow them to challenge the process",
+    "b": 1
+   },
+   {
+    "s": "E.g. inclined push ups, pushing upwards while standing up etc",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record verified repetitions or the relevant completion outcome",
+    "b": 1
+   },
+   {
+    "s": "The required repetition target varies by programme",
+    "b": 1
+   },
+   {
+    "img": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 1: Power Through: Team Push-Ups",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "NIL",
+    "b": 1
+   },
+   {
+    "s": "Prepare a clear, safe activity space, ensure sufficient room between participants",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "No equipment to reset",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 1: Power Through: Team Push-Ups",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> As a team, you need to complete XXX push-ups. The fastest time to complete XXX push-ups earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> As a team, you need to complete as many push-ups as you can within XXX minutes. The team with the most push-ups within XXX minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Inaccurate counting",
+    "b": 1
+   },
+   {
+    "s": "Incomplete repetitions",
+    "b": 1
+   },
+   {
+    "s": "Unsafe physical exertion",
+    "b": 1
+   },
+   {
+    "s": "Mocking or pressuring teammates",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 1: Power Through: Team Push-Ups",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Distribution of workload</b>"
+   },
+   {
+    "s": "Does the team distribute repetitions fairly?",
+    "b": 1
+   },
+   {
+    "s": "Do stronger participants volunteer for more?",
+    "b": 1
+   },
+   {
+    "s": "Are members pressured to perform beyond their capabilities?",
+    "b": 1
+   },
+   {
+    "s": "<b>Encouragement</b>"
+   },
+   {
+    "s": "How do participants respond when teammates become tired?",
+    "b": 1
+   },
+   {
+    "s": "Is the team supportive or critical?",
+    "b": 1
+   },
+   {
+    "s": "<b>Decision-making</b>"
+   },
+   {
+    "s": "Does the group plan how to divide the workload?",
+    "b": 1
+   },
+   {
+    "s": "Does it adjust the plan when members become fatigued?",
+    "b": 1
+   },
+   {
+    "s": "<b>Inclusion</b>"
+   },
+   {
+    "s": "Does everyone feel able to contribute?",
+    "b": 1
+   },
+   {
+    "s": "<b>Encouragement as the winning condition</b>"
+   },
+   {
+    "s": "When a teammate gets tired and slow, what encouragement is given?",
+    "b": 1
+   },
+   {
+    "s": "Encouragement can literally be the winning condition in this game, who keeps the team going?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "Who contributes to the target?",
+  "o": [
+   "Only the captain",
+   "One nominated player",
+   "The team collectively"
+  ],
+  "c": 2,
+  "x": "The team collectively.",
+  "id": "Q39",
+  "station": "Station 1: Power Through: Team Push-Ups",
+  "old": 189
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "Can stronger players take more reps?",
+  "o": [
+   "Yes, the team distributes reps",
+   "No, everyone must match",
+   "Only after a penalty"
+  ],
+  "c": 0,
+  "x": "Yes, the team distributes reps.",
+  "id": "Q40",
+  "station": "Station 1: Power Through: Team Push-Ups",
+  "old": 190
+ }
+]

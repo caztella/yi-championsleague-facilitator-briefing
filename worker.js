@@ -1,0 +1,47 @@
+import key from './key.js'
+import admin from './admin.html'
+const headers={'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY'}
+const json=x=>Response.json(x,{headers}),fail=(status=400)=>new Response('Request rejected',{status,headers})
+async function authorized(req,env){
+ const tok=req.headers.get('Authorization')||''
+ if(!tok.startsWith('Basic ')||!env.ADMIN_HASH)return false
+ try{
+ const raw=new TextDecoder().decode(Uint8Array.from(atob(tok.slice(6)),c=>c.charCodeAt(0)))
+ if(!raw.startsWith('yi:'))return false
+ const [salt,hash]=env.ADMIN_HASH.trim().split('.')
+ const enc=new TextEncoder(),k=await crypto.subtle.importKey('raw',enc.encode(raw.slice(3)),'PBKDF2',false,['deriveBits'])
+ const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(salt),iterations:100000,hash:'SHA-256'},k,256)
+ const actual=btoa(String.fromCharCode(...new Uint8Array(bits)))
+ return actual===hash
+ }catch{return false}
+}
+export default {async fetch(req,env){
+ const u=new URL(req.url)
+ if(u.pathname.startsWith('/admin')){
+ if(!await authorized(req,env))return new Response('Sign in',{status:401,headers:{...headers,'WWW-Authenticate':'Basic realm="Youth Inspired", charset="UTF-8"'}})
+ if(u.pathname==='/admin/data'){
+ const cursor=Number(u.searchParams.get('before'))||Number.MAX_SAFE_INTEGER
+ return json((await env.DB.prepare('SELECT id,name,contact,date,seconds,score,number,modules,wrong FROM attempts WHERE id < ? ORDER BY id DESC LIMIT 100').bind(cursor).all()).results)}
+ return new Response(admin,{headers:{...headers,'Content-Type':'text/html;charset=utf-8'}})
+ }
+ if(u.pathname!=='/attempt')return env.ASSETS.fetch(req)
+ if(req.method!=='POST'||!req.headers.get('content-type')?.startsWith('application/json')||(req.headers.has('origin')&&req.headers.get('origin')!==u.origin))return fail()
+ let data
+ try{const text=await req.text();if(text.length>8192)return fail();data=JSON.parse(text)}catch{return fail()}
+ const {name,contact,uuid,seconds,lead,answers}=data||{}
+ if(typeof name!=='string'||!name.trim()||name.length>120||typeof contact!=='string'||contact.length>160||typeof uuid!=='string'||!/^[a-f0-9-]{36}$/.test(uuid)||!Number.isSafeInteger(seconds)||seconds<0||!answers||typeof lead!=='boolean')return fail()
+ const modules={},wrong=[]
+ let count=0
+ for(const p of Object.values(key)){
+ if(!lead&&p.m===7)continue
+ const a=answers[p.id]
+ if(!Number.isInteger(a)||!p.o[a]||(p.m===4&&a!==p.c))return fail()
+ count++;const t=modules[p.m]??={correct:0,total:0};t.total++
+ if(a===p.c)t.correct++
+ else wrong.push({module:p.m,section:p.station||p.h,q:p.q,chosen:p.o[a],correct:p.o[p.c],why:p.x})
+ }
+ const score=Math.round(100*(count-wrong.length)/count),date=new Date().toISOString(),person=name.trim().replace(/\s+/g,' ').toLowerCase()
+ await env.DB.prepare('INSERT OR IGNORE INTO attempts(uuid,person,name,contact,date,seconds,score,cleared,number,modules,wrong) SELECT ?,?,?,?,?,?,?,?,COUNT(*)+1,?,? FROM attempts WHERE person=?').bind(uuid,person,name.trim(),contact,date,seconds,score,+(score===100),JSON.stringify(modules),JSON.stringify(wrong),person).run()
+ const r=await env.DB.prepare('SELECT date,score,number FROM attempts WHERE uuid=?').bind(uuid).first()
+ return json(r)
+}}

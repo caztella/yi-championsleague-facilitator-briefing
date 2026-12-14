@@ -1,0 +1,183 @@
+[
+ {
+  "m": 6,
+  "station": "Station 11: Target Shot: Ping-Pong Cup Toss",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "20 target cups and 20 ping-pong balls for the time-based challenge",
+    "b": 1
+   },
+   {
+    "s": "Participants attempt to land balls into different target cups",
+    "b": 1
+   },
+   {
+    "s": "Each successful target counts once",
+    "b": 1
+   },
+   {
+    "s": "Score-based: if all 20 cups are filled before time ends, every 10 seconds remaining is worth 1 extra cup, and less than 10 seconds remaining is worth 1 extra cup",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record unique successful targets or successful completion",
+    "b": 1
+   },
+   {
+    "video": "https://www.youtube.com/shorts/sf7UUpI2Y7A"
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 11: Target Shot: Ping-Pong Cup Toss",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "20 target cups",
+    "b": 1
+   },
+   {
+    "s": "20 ping-pong balls",
+    "b": 1
+   },
+   {
+    "s": "Marked throwing line",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Collect all ping-pong balls",
+    "b": 1
+   },
+   {
+    "s": "Empty and reposition the target cups",
+    "b": 1
+   },
+   {
+    "s": "Check the throwing line marking is clear",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 11: Target Shot: Ping-Pong Cup Toss",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> There are 20 target cups and 20 ping-pong balls. Land the balls into the target cups. Each target cup counts only once. The fastest time to fill all 20 cups earns 100 points!"
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> Land ping-pong balls into the 20 target cups. Each target cup counts only once. The team with the most cups filled within XXX minutes earns 100 points! If all 20 cups are filled before the time ends, every 10 seconds remaining is worth 1 extra cup. Less than 10 seconds remaining is worth 1 extra cup."
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Crossing the throwing line",
+    "b": 1
+   },
+   {
+    "s": "Moving cups",
+    "b": 1
+   },
+   {
+    "s": "Counting the same target twice",
+    "b": 1
+   },
+   {
+    "s": "Throwing during ball retrieval",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 11: Target Shot: Ping-Pong Cup Toss",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Practice and improvement</b>"
+   },
+   {
+    "s": "Do participants learn from previous throws?",
+    "b": 1
+   },
+   {
+    "s": "<b>Strategy</b>"
+   },
+   {
+    "s": "Does the team prioritise easier or harder targets?",
+    "b": 1
+   },
+   {
+    "s": "<b>Role allocation</b>"
+   },
+   {
+    "s": "How does the team distribute attempts?",
+    "b": 1
+   },
+   {
+    "s": "<b>Support</b>"
+   },
+   {
+    "s": "Do participants encourage those who struggle?",
+    "b": 1
+   },
+   {
+    "s": "<b>Risk versus reward</b>"
+   },
+   {
+    "s": "How do participants balance difficulty and available opportunities?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "How many cups are set for the time challenge?",
+  "o": [
+   "10",
+   "20",
+   "30"
+  ],
+  "c": 1,
+  "x": "20.",
+  "id": "Q59",
+  "station": "Station 11: Target Shot: Ping-Pong Cup Toss",
+  "old": 306
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "Two balls land in one cup. How many targets count?",
+  "o": [
+   "Two",
+   "Zero",
+   "One, each cup counts once"
+  ],
+  "c": 2,
+  "x": "One, each cup counts once.",
+  "id": "Q60",
+  "station": "Station 11: Target Shot: Ping-Pong Cup Toss",
+  "old": 307
+ }
+]

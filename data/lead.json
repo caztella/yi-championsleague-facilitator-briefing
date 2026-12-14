@@ -1,0 +1,122 @@
+[
+ {
+  "m": 7,
+  "h": "[FOR LEAD FACILITATOR] Setting the XXX Values",
+  "body": [
+   {
+    "s": "The Lead Facilitator confirms every XXX value before the programme, based on the number of groups and group size. Score-based challenges run for XXX minutes, confirmed by the Lead Facilitator based on station rotation time. The formulas below are just a guide, adjust them to the age, fitness and ability of the students."
+   }
+  ],
+  "old": 342
+ },
+ {
+  "m": 7,
+  "h": "[FOR LEAD FACILITATOR] Setting the XXX Values",
+  "table": [
+   [
+    "<b>Station</b>",
+    "<b>Formula</b>",
+    "<b>Rough number for a group of 15</b>"
+   ],
+   [
+    "1. Power Through: Team Push-Ups",
+    "About 25 to 30 push-ups per person",
+    "About 375 to 450 push-ups"
+   ],
+   [
+    "2. Move As One: Jumping Jacks",
+    "About 40 jumping jacks per person",
+    "About 600 jumping jacks"
+   ],
+   [
+    "3. Zoom Out",
+    "Fixed: two sets of picture cards",
+    "Two sets"
+   ],
+   [
+    "4. Key Punch",
+    "Fixed: cards numbered 1 to 30",
+    "30 cards"
+   ],
+   [
+    "5. Tilt-A-Cup",
+    "Confirm how many pairs must complete it",
+    "7 pairs, 1 student rotates in"
+   ],
+   [
+    "6. Ring the Target",
+    "Fixed: 5 bottles, 10 hoops",
+    "5 bottles, 10 hoops"
+   ],
+   [
+    "7. Tower Up",
+    "1 pyramid per 3 people, minimum 1, cap 3, 10 levels each",
+    "3 pyramids (capped)"
+   ],
+   [
+    "8. Build It High: Jenga",
+    "1 tower per 3 people, minimum 1, cap 5, at least 7 vertical levels",
+    "5 towers"
+   ],
+   [
+    "9. Catch the Flow",
+    "Passes roughly age divided by 2, plus 3",
+    "About 10 passes (age 13)"
+   ],
+   [
+    "10. Word Rush",
+    "Words roughly age divided by 2, plus 3; MRT stations or countries",
+    "About 10 words (age 13)"
+   ],
+   [
+    "11. Target Shot",
+    "Fixed: 20 cups and 20 balls",
+    "20 cups, 20 balls"
+   ],
+   [
+    "12. Pencil Catch",
+    "No fixed target, score is the sum of successful catches",
+    "Each student chooses their number"
+   ],
+   [
+    "13. Ultimate Tic-Tac-Toe",
+    "Capped at 10 minutes at the station",
+    "10 minutes maximum"
+   ],
+   [
+    "14. Bean Sorting",
+    "Confirm smallest bean and quantity from programme logistics",
+    "Set by logistics"
+   ]
+  ],
+  "old": 343
+ },
+ {
+  "m": 7,
+  "h": "[FOR LEAD FACILITATOR] Setting the XXX Values",
+  "q": "Who confirms XXX?",
+  "o": [
+   "The Lead Facilitator",
+   "Students",
+   "The previous group"
+  ],
+  "c": 0,
+  "x": "The Lead Facilitator.",
+  "id": "Q67",
+  "old": 344
+ },
+ {
+  "m": 7,
+  "h": "[FOR LEAD FACILITATOR] Setting the XXX Values",
+  "q": "What informs the targets?",
+  "o": [
+   "Yesterday’s record alone",
+   "Group size and ability",
+   "The fastest player"
+  ],
+  "c": 1,
+  "x": "Group size and ability.",
+  "id": "Q68",
+  "old": 345
+ }
+]

@@ -1,0 +1,505 @@
+[
+ {
+  "m": 4,
+  "h": "Safety and Incident Response",
+  "body": [
+   {
+    "s": "Safety takes priority over scores."
+   },
+   {
+    "s": "Facilitators must ensure that participants use equipment appropriately and remain within safe activity boundaries."
+   },
+   {
+    "s": "Monitor fatigue, distress, injury and unsafe behaviour."
+   },
+   {
+    "s": "Use the following response sequence:"
+   },
+   {
+    "table": [
+     [
+      "<b>STOP</b>",
+      "<b>SECURE</b>",
+      "<b>ASSIST</b>",
+      "<b>INFORM</b>",
+      "<b>DOCUMENT</b>"
+     ],
+     [
+      "Stop the affected activity.",
+      "Prevent further harm.",
+      "Obtain appropriate help or first aid.",
+      "Contact the Lead Trainer or follow the established emergency procedure.",
+      "Record the incident when immediate safety needs have been addressed."
+     ]
+    ]
+   },
+   {
+    "s": "All significant operational communications should be directed to the Lead Trainer."
+   }
+  ],
+  "old": 145
+ },
+ {
+  "m": 4,
+  "h": "Incident Reporting",
+  "body": [
+   {
+    "s": "When an incident occurs, report it directly into the YI WhatsApp group chat using the incident report template below. Report first, then continue managing the situation with your group."
+   },
+   {
+    "s": "⚠️ Incident Report ⚠️"
+   },
+   {
+    "s": "Who (Name):"
+   },
+   {
+    "s": "Group / Class:"
+   },
+   {
+    "s": "Where:"
+   },
+   {
+    "s": "When:"
+   },
+   {
+    "s": "What happened (explain nature of the incident):"
+   },
+   {
+    "s": "Current status (explain how the student is right now and what was done):"
+   }
+  ],
+  "old": 148
+ },
+ {
+  "m": 4,
+  "h": "Lost or Missing Student",
+  "body": [
+   {
+    "s": "If a student cannot be accounted for, activate this procedure immediately."
+   },
+   {
+    "s": "<b>1. Stop and Confirm</b>"
+   },
+   {
+    "s": "Stop your group and conduct a headcount. Check whether the student is with a nearby group, a teacher, a toilet group or a station facilitator."
+   },
+   {
+    "s": "<b>2. Report as Incident</b>"
+   },
+   {
+    "s": "If the student is not located, inform the Lead Facilitator through the YI WhatsApp group chat using the incident report template. The Lead Facilitator will notify the school."
+   },
+   {
+    "s": "<b>3. Hold Group Position</b>"
+   },
+   {
+    "s": "Keep your group at a safe holding area unless instructed otherwise. This prevents further confusion and allows teachers and facilitators to manage the search. All groups will conduct a headcount to ensure no other students are missing."
+   },
+   {
+    "s": "<b>4. Search Nearby Areas</b>"
+   },
+   {
+    "s": "The teacher with your group may try to contact the student by mobile phone. Meanwhile, the Lead Facilitator or another available adult, not the group facilitator, will check the immediate surrounding area, including:"
+   },
+   {
+    "s": "Toilets",
+    "b": 1
+   },
+   {
+    "s": "Nearby shelters",
+    "b": 1
+   },
+   {
+    "s": "Walkways",
+    "b": 1
+   },
+   {
+    "s": "Previous station area",
+    "b": 1
+   },
+   {
+    "s": "Nearby public seating areas",
+    "b": 1
+   },
+   {
+    "s": "<b>5. Resumption of Programme</b>"
+   },
+   {
+    "s": "The programme will only resume upon clearance from the Lead Facilitator."
+   }
+  ],
+  "old": 150
+ },
+ {
+  "m": 4,
+  "h": "Heat and Fatigue Management",
+  "body": [
+   {
+    "s": "Preventive measures:"
+   },
+   {
+    "s": "Remind students to bring a filled water bottle",
+    "b": 1
+   },
+   {
+    "s": "Build hydration breaks into transitions and station time",
+    "b": 1
+   },
+   {
+    "s": "Modify high-intensity activities if students show signs of overheating",
+    "b": 1
+   },
+   {
+    "s": "Encourage students to inform facilitators early if they feel dizzy, nauseous, breathless or unwell",
+    "b": 1
+   },
+   {
+    "s": "Watch for signs of heat injury or exhaustion:"
+   },
+   {
+    "s": "Dizziness",
+    "b": 1
+   },
+   {
+    "s": "Headache",
+    "b": 1
+   },
+   {
+    "s": "Nausea",
+    "b": 1
+   },
+   {
+    "s": "Excessive fatigue",
+    "b": 1
+   },
+   {
+    "s": "Unsteady walking",
+    "b": 1
+   },
+   {
+    "s": "Unusual confusion",
+    "b": 1
+   },
+   {
+    "s": "Pale or flushed appearance",
+    "b": 1
+   },
+   {
+    "s": "Cramps",
+    "b": 1
+   },
+   {
+    "s": "Breathlessness",
+    "b": 1
+   },
+   {
+    "s": "Pay particular attention to students who are unusually quiet, pale, weak or disengaged. If you are unsure, stop the activity for that student, move them to shade, give them water and report it in the YI WhatsApp group chat."
+   }
+  ],
+  "old": 153
+ },
+ {
+  "m": 4,
+  "h": "Risk Assessment Management System",
+  "body": [
+   {
+    "s": "This Risk Assessment and Method Statement (RAMS) covers the Champions League programme. Facilitators must read it before the programme and apply the controls at their stations. Risk level is assessed after controls are in place."
+   },
+   {
+    "table": [
+     [
+      "<b>Activity</b>",
+      "<b>Hazard and possible harm</b>",
+      "<b>Risk controls</b>",
+      "<b>Risk level</b>"
+     ],
+     [
+      "Mass icebreakers and energisers",
+      "Collision, falls and overexertion during fast movement in a large group",
+      "Clear activity space, facilitator-led pacing, timed rounds with rest, stop signal briefed before starting",
+      "Medium"
+     ],
+     [
+      "Free-flow movement between stations",
+      "Trips, collisions and crowding as teams move around the venue",
+      "Marked station areas, clear walkways, facilitators roving with groups, no running between stations",
+      "Low"
+     ],
+     [
+      "Team Push-Ups and Jumping Jacks",
+      "Muscle strain, joint injury, dizziness and overexertion",
+      "Modified movements permitted, alternative roles for students unable to perform, hydration breaks",
+      "Low"
+     ],
+     [
+      "Hula Hoop Roll and Ping-Pong Cup Toss",
+      "Trips over hoops and balls, students entering the throwing or rolling area",
+      "Marked rolling and throwing lines, retrieval only on facilitator signal, equipment collected between attempts",
+      "Medium"
+     ],
+     [
+      "Tilt-A-Cup and Pencil Catch",
+      "Eye injury from bouncing balls or tossed pencils, slips on dropped equipment",
+      "Pairs spaced apart, pencils tossed away from the face, dropped equipment picked up immediately",
+      "Low"
+     ],
+     [
+      "Tower Up and Build It High",
+      "Cups and blocks falling, crowding and pushing around towers",
+      "Stable construction area, one builder at a time near the tower, towers taken down carefully during reset",
+      "Low"
+     ],
+     [
+      "Catch the Flow circle pass",
+      "Collision and falls when tossing and catching in a circle",
+      "Sufficient open space, gentle tosses briefed, shared signal before each round",
+      "Low"
+     ],
+     [
+      "Card, tile and board stations",
+      "Minor cuts from cards, lost pieces causing disputes",
+      "Cards and tiles checked complete at reset, facilitator verifies results before scores are recorded",
+      "Low"
+     ],
+     [
+      "Heat and fatigue throughout the programme",
+      "Heat exhaustion, dehydration, fainting",
+      "Filled water bottles, hydration breaks built into transitions, shade where available, high-intensity activities modified when signs appear",
+      "Medium"
+     ],
+     [
+      "Wet or slippery surfaces",
+      "Slips and falls, especially during movement activities",
+      "Venue checked before the programme, wet areas cordoned or dried, movement activities relocated or modified",
+      "Medium"
+     ],
+     [
+      "Student becomes unwell or injured",
+      "Delayed treatment if facilitators do not notice or respond",
+      "Facilitators monitor students throughout, first aid kit and trained first aider on site, incident reported immediately using the template in this tab",
+      "Medium"
+     ],
+     [
+      "Lost or missing student",
+      "Student unaccounted for during free-flow movement",
+      "Headcounts at transitions, facilitators stay with assigned groups, lost student procedure in this tab activated immediately",
+      "Low (done in school)"
+     ],
+     [
+      "Emotional distress or conflict",
+      "Distress, exclusion or arguments during competitive stations",
+      "Fair play briefed, facilitators watch group dynamics, debrief normalises mistakes, teacher informed of concerns",
+      "Medium"
+     ],
+     [
+      "Bodypaint and Body Color energisers",
+      "Unwanted physical contact, discomfort with personal space, touching dirty surfaces",
+      "Contact-free alternatives offered, students may opt out of contact, colours and surfaces chosen are clean and safe to touch, hands washed after",
+      "Low"
+     ],
+     [
+      "Line Up team icebreaker",
+      "Crowding, pushing and frustration when students cannot talk",
+      "Sufficient space for the line, facilitator supervises closely, sign language and gestures briefed as the communication method",
+      "Low"
+     ],
+     [
+      "Competitive pressure and record chasing",
+      "Overexertion, unsafe technique and disputes as teams chase records or points",
+      "Facilitator verifies all records, unsafe attempts stopped and not counted, fair play and integrity briefed before gameplay",
+      "Medium"
+     ],
+     [
+      "Damaged or faulty equipment",
+      "Cuts from cracked cups or splintered pencils, trips over broken equipment",
+      "Equipment inspected before the programme and at every reset, damaged items removed immediately, spares available",
+      "Low"
+     ],
+     [
+      "Pre-existing medical conditions",
+      "Asthma, epilepsy, heart conditions or allergies triggered by exertion, heat or environment",
+      "Teachers confirm medical information before the programme, students carry personal medication, facilitators briefed on students to watch",
+      "Medium"
+     ],
+     [
+      "Sun, rain and lightning at outdoor venues",
+      "Sunburn, heat injury, slips on wet ground, lightning strike",
+      "Shade and hydration provided, sunscreen encouraged, programme paused and students moved under shelter during lightning, resumed only after the all-clear",
+      "Medium"
+     ],
+     [
+      "Insects and pests outdoors",
+      "Bites, stings and allergic reactions",
+      "Venue checked for nests and standing water, students briefed not to disturb insects, first aider aware of allergy cases",
+      "Low"
+     ],
+     [
+      "Students with additional needs",
+      "Exclusion, distress or injury if activities are not adapted",
+      "Teachers share needs in advance, alternative roles and modified movements offered, facilitators check in discreetly during stations",
+      "Medium"
+     ],
+     [
+      "Setup and teardown by facilitators",
+      "Manual handling strains, trips over equipment and cables",
+      "Heavy items carried by two people, walkways kept clear, equipment stacked neatly at station areas",
+      "Low"
+     ],
+     [
+      "Safeguarding during the programme",
+      "Students left unsupervised, inappropriate one-to-one situations",
+      "Facilitators stay with assigned groups in open areas, headcounts at transitions, concerns reported to Lead Facilitator and teacher immediately",
+      "Low"
+     ]
+    ]
+   }
+  ],
+  "old": 156
+ },
+ {
+  "m": 4,
+  "h": "Method Statement",
+  "body": [
+   {
+    "s": "Before the programme:"
+   },
+   {
+    "s": "Lead Facilitator walks the venue, checks surfaces, shade, water points and station spacing",
+    "b": 1
+   },
+   {
+    "s": "Equipment checked complete and undamaged, first aid kit confirmed on site",
+    "b": 1
+   },
+   {
+    "s": "Facilitators briefed on this RAMS, the incident template and the lost student procedure",
+    "b": 1
+   },
+   {
+    "s": "During the programme:"
+   },
+   {
+    "s": "Safety rules and stop signal briefed to students before gameplay begins",
+    "b": 1
+   },
+   {
+    "s": "Facilitators stay with their groups, monitor fatigue and behaviour, and enforce station controls",
+    "b": 1
+   },
+   {
+    "s": "Hydration breaks taken at transitions, activities modified if heat or fatigue signs appear",
+    "b": 1
+   },
+   {
+    "s": "Incidents reported immediately into the YI WhatsApp group using the template in this tab",
+    "b": 1
+   },
+   {
+    "s": "After the programme:"
+   },
+   {
+    "s": "Headcount completed before students are dismissed to teachers",
+    "b": 1
+   },
+   {
+    "s": "Equipment collected, counted and checked for damage",
+    "b": 1
+   },
+   {
+    "s": "Incidents and near misses reviewed, and this RAMS updated before the next programme",
+    "b": 1
+   }
+  ],
+  "old": 158
+ },
+ {
+  "m": 4,
+  "h": "Method Statement",
+  "q": "First response to an incident:",
+  "o": [
+   "Finish the station.",
+   "Take photos.",
+   "Stop, secure, assist, inform, document.",
+   "Wait for the teacher."
+  ],
+  "c": 2,
+  "x": "Stop the activity and secure the area before moving on.",
+  "id": "Q31",
+  "old": 161
+ },
+ {
+  "m": 4,
+  "h": "Method Statement",
+  "q": "Incident reports go:",
+  "o": [
+   "In the AAR only.",
+   "To students.",
+   "Nowhere.",
+   "Into the YI WhatsApp group using the template."
+  ],
+  "c": 3,
+  "x": "Use the agreed template and reporting channel.",
+  "id": "Q32",
+  "old": 162
+ },
+ {
+  "m": 4,
+  "h": "Method Statement",
+  "q": "A student cannot be accounted for. First:",
+  "o": [
+   "Stop your group and headcount.",
+   "Search alone.",
+   "Continue the programme.",
+   "Send students to search."
+  ],
+  "c": 0,
+  "x": "Account for your group first.",
+  "id": "Q33",
+  "old": 163
+ },
+ {
+  "m": 4,
+  "h": "Method Statement",
+  "q": "Programme resumes after a lost student only on:",
+  "o": [
+   "Your judgement.",
+   "Lead Facilitator clearance.",
+   "Teacher request.",
+   "Student vote."
+  ],
+  "c": 1,
+  "x": "Only the Lead Facilitator clears the restart.",
+  "id": "Q34",
+  "old": 164
+ },
+ {
+  "m": 4,
+  "h": "Method Statement",
+  "q": "Signs of heat injury include:",
+  "o": [
+   "Hunger only.",
+   "Excitement.",
+   "Dizziness, nausea, confusion.",
+   "Sweating only."
+  ],
+  "c": 2,
+  "x": "These are warning signs in the heat and fatigue briefing.",
+  "id": "Q35",
+  "old": 165
+ },
+ {
+  "m": 4,
+  "h": "Method Statement",
+  "q": "A student is unusually quiet, pale and disengaged.",
+  "o": [
+   "Ignore.",
+   "Make them run.",
+   "Send them alone to rest.",
+   "Check on them and inform the Lead Facilitator."
+  ],
+  "c": 3,
+  "x": "Changes in behaviour call for a check-in and escalation.",
+  "id": "Q36",
+  "old": 166
+ }
+]

@@ -1,0 +1,186 @@
+[
+ {
+  "m": 6,
+  "station": "Station 13: Ultimate Tic-Tac-Toe",
+  "h": "How to play & scoring",
+  "body": [
+   {
+    "title": "Internal facilitator notes"
+   },
+   {
+    "s": "Two teams compete using nested Tic-Tac-Toe rules",
+    "b": 1
+   },
+   {
+    "s": "Each move determines the board in which the opposing player must make their next move",
+    "b": 1
+   },
+   {
+    "s": "The objective is to win the larger grid",
+    "b": 1
+   },
+   {
+    "s": "Every small board won can earn points if there is no overall winner",
+    "b": 1
+   },
+   {
+    "s": "This station is not time-based, but cap it at 10 minutes",
+    "b": 1
+   },
+   {
+    "title": "Scoring"
+   },
+   {
+    "s": "Record match outcome, relevant small-board results and any approved scoring values",
+    "b": 1
+   },
+   {
+    "video": "https://www.youtube.com/watch?v=L96GZCfTFzs"
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 13: Ultimate Tic-Tac-Toe",
+  "h": "Equipment, setup & reset",
+  "body": [
+   {
+    "s": "Nine small Tic-Tac-Toe boards arranged into one larger board",
+    "b": 1
+   },
+   {
+    "title": "Station reset"
+   },
+   {
+    "s": "Clear all marks or pieces from the nine small boards",
+    "b": 1
+   },
+   {
+    "s": "Check the boards are arranged into the larger grid",
+    "b": 1
+   },
+   {
+    "s": "Confirm both teams' markers or pieces are complete",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 13: Ultimate Tic-Tac-Toe",
+  "h": "Participant instructions & common faults",
+  "body": [
+   {
+    "script": [
+     {
+      "s": "<b>Time-based:</b> Two teams compete on nine small boards arranged into one larger board. Where you play in a small board determines which board your opponent plays in next. The first team to win the larger grid earns 100 points! This station is capped at 10 minutes."
+     },
+     {
+      "s": "<b>OR</b>"
+     },
+     {
+      "s": "<b>Score-based:</b> Two teams compete on nine small boards arranged into one larger board. Where you play in a small board determines which board your opponent plays in next. Every small board won earns points, even if there is no overall winner. The team with the most small boards won within 10 minutes earns 100 points!"
+     }
+    ]
+   },
+   {
+    "title": "Common faults"
+   },
+   {
+    "s": "Playing on the wrong board",
+    "b": 1
+   },
+   {
+    "s": "Claiming invalid wins",
+    "b": 1
+   },
+   {
+    "s": "Continuing on completed boards",
+    "b": 1
+   },
+   {
+    "s": "Misapplying nested-board rules",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "station": "Station 13: Ultimate Tic-Tac-Toe",
+  "h": "Potential observations",
+  "body": [
+   {
+    "s": "<b>Strategic thinking</b>"
+   },
+   {
+    "s": "Does the team consider immediate moves and longer-term consequences?",
+    "b": 1
+   },
+   {
+    "s": "<b>Planning ahead</b>"
+   },
+   {
+    "s": "Do participants anticipate opponents' responses?",
+    "b": 1
+   },
+   {
+    "s": "<b>Decision-making</b>"
+   },
+   {
+    "s": "How are moves chosen?",
+    "b": 1
+   },
+   {
+    "s": "<b>Disagreement</b>"
+   },
+   {
+    "s": "What happens when teammates prefer different strategies?",
+    "b": 1
+   },
+   {
+    "s": "<b>Risk management</b>"
+   },
+   {
+    "s": "Does the team pursue opportunities or focus on preventing an opponent's win?",
+    "b": 1
+   },
+   {
+    "s": "<b>Adaptability</b>"
+   },
+   {
+    "s": "How does strategy change as the board develops?",
+    "b": 1
+   }
+  ]
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "What determines the next board?",
+  "o": [
+   "A coin toss",
+   "The facilitator",
+   "The preceding move"
+  ],
+  "c": 2,
+  "x": "The preceding move.",
+  "id": "Q63",
+  "station": "Station 13: Ultimate Tic-Tac-Toe",
+  "old": 329
+ },
+ {
+  "m": 6,
+  "h": "Common Faults",
+  "q": "A player chooses a different board despite an available required board. What do you flag?",
+  "o": [
+   "Wrong board",
+   "A legal shortcut",
+   "A draw"
+  ],
+  "c": 0,
+  "x": "Wrong board.",
+  "id": "Q64",
+  "station": "Station 13: Ultimate Tic-Tac-Toe",
+  "old": 330
+ }
+]
