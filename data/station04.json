@@ -236,14 +236,14 @@
  {
   "m": 6,
   "h": "Common Faults",
-  "q": "The sequence skips 17. What do you flag?",
+  "q": "A team taps the cards in order but skips number 17. What do you call, and what is the penalty?",
   "o": [
-   "Incorrect sequence",
-   "A time bonus",
-   "Nothing if all cards are visible"
+   "Incorrect sequence, no points deducted, the team restarts from the beginning",
+   "Deliberate cheating, minus 250 points",
+   "Nothing, minus 0 points, as long as all cards are visible"
   ],
   "c": 0,
-  "x": "Incorrect sequence.",
+  "x": "A wrong sequence means restart from the beginning. No points are deducted.",
   "id": "Q46",
   "station": "Station 4: Key Punch",
   "old": 227

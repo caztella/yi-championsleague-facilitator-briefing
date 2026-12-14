@@ -169,14 +169,14 @@
  {
   "m": 6,
   "h": "Common Faults",
-  "q": "A player holds the pyramid for inspection. What do you flag?",
+  "q": "A player holds the cup pyramid steady while you check it. What do you call, and what is the penalty?",
   "o": [
-   "Support during verification",
-   "A missing cup",
-   "Nothing"
+   "Support during verification, no points deducted, but the pyramid does not count until it stands unsupported",
+   "Unsafe behaviour, minus 500 points",
+   "A missing cup, minus 100 points"
   ],
   "c": 0,
-  "x": "Support during verification.",
+  "x": "The pyramid must stand on its own to count. No points are deducted.",
   "id": "Q52",
   "station": "Station 7: Tower Up: Giant Cup Pyramid",
   "old": 263

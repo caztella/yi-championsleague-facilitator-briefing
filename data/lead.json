@@ -1,7 +1,7 @@
 [
  {
   "m": 7,
-  "h": "[FOR LEAD FACILITATOR] Setting the XXX Values",
+  "h": "Logistics: Setting the XXX Values",
   "body": [
    {
     "s": "The Lead Facilitator confirms every XXX value before the programme, based on the number of groups and group size. Score-based challenges run for XXX minutes, confirmed by the Lead Facilitator based on station rotation time. The formulas below are just a guide, adjust them to the age, fitness and ability of the students."
@@ -11,7 +11,7 @@
  },
  {
   "m": 7,
-  "h": "[FOR LEAD FACILITATOR] Setting the XXX Values",
+  "h": "Logistics: Setting the XXX Values",
   "table": [
    [
     "<b>Station</b>",
@@ -93,7 +93,7 @@
  },
  {
   "m": 7,
-  "h": "[FOR LEAD FACILITATOR] Setting the XXX Values",
+  "h": "Logistics: Setting the XXX Values",
   "q": "Who confirms XXX?",
   "o": [
    "The Lead Facilitator",
@@ -107,7 +107,7 @@
  },
  {
   "m": 7,
-  "h": "[FOR LEAD FACILITATOR] Setting the XXX Values",
+  "h": "Logistics: Setting the XXX Values",
   "q": "What informs the targets?",
   "o": [
    "Yesterday’s record alone",

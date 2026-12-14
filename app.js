@@ -1,5 +1,5 @@
 function uid(){return crypto.randomUUID?.()||Array.from(crypto.getRandomValues(new Uint8Array(18)),x=>x.toString(16).padStart(2,'0')).join('')}
-const $=id=>document.getElementById(id), names=[,'Your role','How to play','Debrief & reflection','Safety & incident response','Operations & wrap-up','The stations','Lead facilitator · Optional'],recap=['Check which scoring version applies and confirm all XXX values.','Stay with your group and give them space to make decisions.','Explain the goal, observe play and record the result.','Help participants share, analyse and transfer what they learnt.','Stop, secure, assist, inform and document.','Complete the score check and after-action review.','You’ve covered the station rules, resets and common faults.','Confirm the values with the team before play.']
+const $=id=>document.getElementById(id), names=[,'Your role','How to play','Debrief & reflection','Safety & incident response','Operations & wrap-up','The stations','Logistics & XXX values · Optional'],recap=['Check which scoring version applies and confirm all XXX values.','Stay with your group and give them space to make decisions.','Explain the goal, observe play and record the result.','Help participants share, analyse and transfer what they learnt.','Stop, secure, assist, inform and document.','Complete the score check and after-action review.','You’ve covered the station rules, resets and common faults.','Confirm the values with the team before play.']
 const offline=location.protocol==='file:',storeKey='yi-cl-v3',fresh=()=>({i:0,seen:{},answers:{},start:Date.now(),uuid:uid(),mode:'home'}),esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 let s,volatile=false,busy=false
 try{s=JSON.parse(localStorage.getItem(storeKey))}catch{}
@@ -7,7 +7,7 @@ s ||=fresh()
 function save(){try{localStorage.setItem(storeKey,JSON.stringify(s))}catch{volatile=true}}
 pages.forEach((p,i)=>p.i=i)
 const group=m=>pages.filter(p=>p.m===m),questions=pages.filter(p=>p.q),safety=group(4).filter(p=>p.q),ok=p=>s.answers[p.id]===p.c,done=p=>p.q?p.id in s.answers:!!s.seen[p.i],complete=m=>group(m).every(done)&&(m!==4||safety.every(ok)),required=()=>pages.filter(p=>p.m!==7||s.lead),missing=()=>required().find(p=>!done(p)),wrong=()=>required().filter(p=>p.q&&!ok(p))
-const btn=(label,fn,cls='row')=>'<button class="'+cls+'" onclick="'+fn+'">'+label+'</button>',next=(label,fn)=>btn(label+' &nbsp; →',fn,'primary'),back=fn=>btn('← Back',fn,'quiet'),tag=t=>'<div class="tag">'+t+'</div>',head=t=>'<h1>'+t+'</h1>',jump=i=>'openPage('+i+')',pic=(id,h)=>'<figure><button onclick="expandPic('+id+')" aria-label="Enlarge '+esc(h)+'"><img src="'+pics[id]+'" alt="'+esc(h)+'"></button><small>Tap to enlarge</small></figure>'
+const btn=(label,fn,cls='row')=>'<button class="'+cls+'" onclick="'+fn+'">'+label+'</button>',next=(label,fn)=>btn(label+' &nbsp; →',fn,'primary'),back=fn=>btn('← Back',fn,'quiet'),tag=t=>'<div class="tag">'+t+'</div>',head=t=>'<h1>'+t+'</h1>',jump=i=>'openPage('+i+')',pic=(id,h)=>'<figure><button onclick="expandPic('+id+')" aria-label="Enlarge '+esc(h)+'"><img src="'+pics[id]+'" alt="'+esc(h)+'"'+(id===16?' style="transform:rotate(-90deg)"':'')+'></button><small>Tap to enlarge</small></figure>'
 $('logo').src=pics[1]
 function expandPic(id){const z=$('zoom');z.querySelector('img').src=pics[id];z.showModal();z.scrollLeft=z.scrollTop=0}
 function draw(html,foot=''){
@@ -63,7 +63,7 @@ function pageList(){
 }
 function directoryReview(filter){
  const items=required().filter(t=>filter==='Remaining'?!done(t):t.q&&done(t)&&(filter==='Questions'||ok(t)===(filter==='Correct')))
- showList(filter,items.map(t=>'<button class="row" '+(allowed(t)?'':'disabled')+' onclick="choose('+t.i+')">'+(t.station||names[t.m])+' · '+(t.q||t.h)+'</button>').join('')||'<p>No matching pages.</p>')
+ showList(filter,btn('Jump back to the end','closeList();go(s.result?\'results\':\'summary\')')+items.map(t=>'<button class="row" '+(allowed(t)?'':'disabled')+' onclick="choose('+t.i+')">'+(t.station||names[t.m])+' · '+(t.q||t.h)+'</button>').join('')||'<p>No matching pages.</p>')
 }
 
 const matchText=p=>[names[p.m],p.station,p.h,p.q,JSON.stringify(p.body),JSON.stringify(p.table)].join(' ').replace(/<[^>]*>/g,'').toLowerCase()

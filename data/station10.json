@@ -173,14 +173,14 @@
  {
   "m": 6,
   "h": "Common Faults",
-  "q": "A team repeats an accepted word. What do you flag?",
+  "q": "A team submits a word that was already accepted earlier. What do you call, and what is the penalty?",
   "o": [
-   "A repeated entry",
-   "A bonus word",
-   "A category change"
+   "A repeated word, no points deducted, the word simply does not count",
+   "Sharing answers, minus 100 points",
+   "Deliberate cheating, minus 250 points"
   ],
   "c": 0,
-  "x": "A repeated entry.",
+  "x": "Repeated words do not count. No points are deducted.",
   "id": "Q58",
   "station": "Station 10: Word Rush: Alphabet Scramble",
   "old": 296

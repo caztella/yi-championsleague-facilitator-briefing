@@ -170,14 +170,14 @@
  {
   "m": 6,
   "h": "Common Faults",
-  "q": "Someone makes a partial movement. What do you flag?",
+  "q": "A student does a partial jumping jack instead of a full one. What do you call, and what is the penalty?",
   "o": [
-   "A timing fault",
-   "A false start",
-   "An incomplete rep"
+   "A timing fault, minus 100 points",
+   "A false start, minus 250 points",
+   "An incomplete rep, no points deducted, the rep simply does not count"
   ],
   "c": 2,
-  "x": "An incomplete rep.",
+  "x": "Incomplete reps do not count towards the target. No points are deducted.",
   "id": "Q42",
   "station": "Station 2: Move As One: Jumping Jacks",
   "old": 202

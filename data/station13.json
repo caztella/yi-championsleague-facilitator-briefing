@@ -171,14 +171,14 @@
  {
   "m": 6,
   "h": "Common Faults",
-  "q": "A player chooses a different board despite an available required board. What do you flag?",
+  "q": "In Ultimate Tic-Tac-Toe, the previous move sends a player to a specific small board, and that board is still available. The player plays on a different board instead. What do you call, and what is the penalty?",
   "o": [
-   "Wrong board",
-   "A legal shortcut",
-   "A draw"
+   "Wrong board, no points deducted, the move does not count and must be replayed on the correct board",
+   "A legal shortcut, minus 0 points",
+   "Deliberate cheating, minus 250 points"
   ],
   "c": 0,
-  "x": "Wrong board.",
+  "x": "Players must play on the board the previous move sends them to, when it is available. No points are deducted, the move is replayed.",
   "id": "Q64",
   "station": "Station 13: Ultimate Tic-Tac-Toe",
   "old": 330

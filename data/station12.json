@@ -12,7 +12,7 @@
     "b": 1
    },
    {
-    "s": "Toss the pencils into the air and catch all of them on the back of the same hand",
+    "s": "Toss the pencils into the air and catch all of them in the palm of the same hand",
     "b": 1
    },
    {
@@ -81,13 +81,13 @@
    {
     "script": [
      {
-      "s": "<b>Time-based:</b> Place ten pencils on the back of one hand, toss them into the air, and catch all ten on the back of the same hand. The fastest time for XXX team members to complete a successful catch earns 100 points!"
+      "s": "<b>Time-based:</b> Place ten pencils on the back of one hand, toss them into the air, and catch all ten in the palm of the same hand. The fastest time for XXX team members to complete a successful catch earns 100 points!"
      },
      {
       "s": "<b>OR</b>"
      },
      {
-      "s": "<b>Score-based:</b> Each person chooses how many pencils to place on the back of their hand. Toss them into the air and catch all of them on the back of the same hand. Each person has 2 tries. If you do not catch all your pencils within 2 tries, you earn no points. The team score is the sum of every person's successful catch. The team with the highest total within XXX minutes earns 100 points!"
+      "s": "<b>Score-based:</b> Each person chooses how many pencils to place on the back of their hand. Toss them into the air and catch all of them in the palm of the same hand. Each person has 2 tries. If you do not catch all your pencils within 2 tries, you earn no points. The team score is the sum of every person's successful catch. The team with the highest total within XXX minutes earns 100 points!"
      }
     ]
    },
@@ -157,14 +157,14 @@
  {
   "m": 6,
   "h": "Common Faults",
-  "q": "Where do the pencils land?",
+  "q": "The pencils are tossed from the back of one hand. Where must they land?",
   "o": [
-   "Back of the same hand",
-   "Opposite palm",
-   "Either hand"
+   "In the palm of the same hand",
+   "On the back of the same hand",
+   "In the palm of the other hand"
   ],
   "c": 0,
-  "x": "Back of the same hand.",
+  "x": "Pencils start on the back of the hand and must land in the palm of the same hand.",
   "id": "Q61",
   "station": "Station 12: Pencil Catch",
   "old": 318
