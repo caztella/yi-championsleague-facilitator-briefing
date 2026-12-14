@@ -119,7 +119,7 @@
  },
  {
   "m": 1,
-  "h": "2.2 The Leadership Challenge",
+  "h": "2.2 Pause and Reflect",
   "body": [
    {
     "s": "The game can also provide opportunities to explore the Five Practices of Exemplary Leadership:"
@@ -140,7 +140,7 @@
  },
  {
   "m": 1,
-  "h": "2.2 The Leadership Challenge",
+  "h": "2.2 Pause and Reflect",
   "old": 22,
   "body": [
    {
@@ -165,7 +165,7 @@
  },
  {
   "m": 1,
-  "h": "2.2 The Leadership Challenge",
+  "h": "2.2 Pause and Reflect",
   "q": "Champions League is mainly designed to develop:",
   "o": [
    "Physical fitness only.",
@@ -180,7 +180,7 @@
  },
  {
   "m": 1,
-  "h": "2.2 The Leadership Challenge",
+  "h": "2.2 Pause and Reflect",
   "q": "What helps students learn from play?",
   "o": [
    "Reflecting on team decisions",
@@ -425,6 +425,18 @@
  {
   "m": 1,
   "h": "3.2 Your Role: Group Facilitator, Not Station Master",
+  "body": [
+   {
+    "s": "<b>Why do people cheat?</b>"
+   },
+   {
+    "s": "Cheating is not only misconduct. It is information for you to understand what is happening in the heads of your students. Students cheat when winning, points or peer status matter more to them than the learning. Respond with fair play and reframing how we win, not penalties alone. If cheating is widespread, the emphasis on winning is part of the problem."
+   }
+  ]
+ },
+ {
+  "m": 1,
+  "h": "3.2 Your Role: Group Facilitator, Not Station Master",
   "q": "Why do students cheat in games?",
   "o": [
    "They are dishonest people.",
@@ -476,6 +488,9 @@
    {
     "s": "Parking lot: write real but off-topic points on a flipchart or whiteboard and return to them later, so the student feels heard and the discussion stays on track",
     "b": 1
+   },
+   {
+    "video": "https://www.youtube.com/watch?v=DZiYUSau5LM"
    }
   ],
   "old": 37
@@ -492,11 +507,11 @@
     "b": 1
    },
    {
-    "s": "\"Let us hear from someone who has not spoken yet\"",
+    "s": "&nbsp;&nbsp;&nbsp;&nbsp;\"Let us hear from someone who has not spoken yet\"",
     "b": 1
    },
    {
-    "s": "“I want to hear from someone on this side of the group”",
+    "s": "&nbsp;&nbsp;&nbsp;&nbsp;“I want to hear from someone on this side of the group”",
     "b": 1
    },
    {
@@ -528,7 +543,7 @@
     "s": "Advocating is stating your view. E.g. \"You guys should have planned beforehand.\""
    },
    {
-    "s": "Facilitators who only inquire can feel evasive while facilitators who only advocate end up giving a lecture. Good facilitators inquire first so students interpret the issue for themselves, then advocate briefly if the students miss something important, then inquire again about what they make of the thing they missed."
+    "s": "Facilitators who only inquire can feel evasive while facilitators who only advocate end up giving a lecture.<br><br>Good facilitators inquire first so students interpret the issue for themselves, then advocate briefly if the students miss something important, then inquire again about what they make of the thing they missed."
    }
   ],
   "old": 39
@@ -621,6 +636,9 @@
   "body": [
    {
     "s": "Tuckman's model provides a useful lens for understanding group behaviour."
+   },
+   {
+    "s": "<div style=\"display:flex;align-items:flex-end;gap:4px;height:120px;margin:16px 0 4px\"><div style=\"flex:1;background:#e8e8e8;height:35%;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-weight:700;color:#4a7c2f\">Forming</div><div style=\"flex:1;background:#f5d7b8;height:60%;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-weight:700\">Storming</div><div style=\"flex:1.4;background:#d9d9d9;height:82%;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-weight:700;color:#2f7fc1\">Norming</div><div style=\"flex:1;background:#e6f4f2;height:100%;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-weight:700;color:#5b2d8e\">Performing</div></div><p style=\"text-align:center;color:#52696a\">Relationship grows over time: Forming, Storming, Norming, Performing</p>"
    }
   ],
   "old": 45

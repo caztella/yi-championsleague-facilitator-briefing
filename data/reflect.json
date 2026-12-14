@@ -49,14 +49,10 @@
    },
    {
     "s": "The SAT debrief framework."
-   }
-  ],
-  "old": 111
- },
- {
-  "m": 3,
-  "h": "17.1 SHARE: What Happened?",
-  "body": [
+   },
+   {
+    "s": "<b>17.1 SHARE: What Happened?</b>"
+   },
    {
     "s": "Help participants <b>describe their experiences.</b>"
    },
@@ -85,14 +81,10 @@
    },
    {
     "s": "Use specific facilitator observations to ground the discussion."
-   }
-  ],
-  "old": 112
- },
- {
-  "m": 3,
-  "h": "17.2 ANALYSE: Why Did It Happen?",
-  "body": [
+   },
+   {
+    "s": "<b>17.2 ANALYSE: Why Did It Happen?</b>"
+   },
    {
     "s": "Explore the causes, emotions and behaviours behind the experience."
    },
@@ -125,14 +117,10 @@
    },
    {
     "s": "Encourage participants to explore different interpretations rather than immediately supplying the facilitator's explanation."
-   }
-  ],
-  "old": 114
- },
- {
-  "m": 3,
-  "h": "17.3 TRANSFER: What Can We Learn and Apply?",
-  "body": [
+   },
+   {
+    "s": "<b>17.3 TRANSFER: What Can We Learn and Apply?</b>"
+   },
    {
     "s": "Connect learning to future situations."
    },
@@ -163,7 +151,7 @@
     "s": "The Transfer stage should align with the objectives from the programme-specific outline."
    }
   ],
-  "old": 116
+  "old": 111
  },
  {
   "m": 3,
@@ -208,7 +196,7 @@
     "s": "\"During the tower activity, I noticed your team changed its approach after the first structure collapsed. What happened?\""
    },
    {
-    "s": "Allow participants to interpret the event before sharing your own interpretation."
+    "s": "<b>Allow participants to interpret the event before sharing your own interpretation.</b>"
    }
   ],
   "old": 121
@@ -231,6 +219,9 @@
    },
    {
     "s": "\"What do you think contributed to the outcome?\""
+   },
+   {
+    "s": "<b>Facilitators need to remain neutral.</b> Your questions should open thinking, not steer students towards your answer."
    }
   ],
   "old": 122
@@ -244,6 +235,21 @@
    },
    {
     "s": "Ask open questions and allow participants time to think."
+   },
+   {
+    "s": "Invite different groups to participate, for example:"
+   },
+   {
+    "s": "“I want to hear one answer from the boys, and one answer from the girls”",
+    "b": 1
+   },
+   {
+    "s": "“I want to hear one answer from the left side, and one answer from the right side”",
+    "b": 1
+   },
+   {
+    "s": "“I want to hear one answer from the P3s, and one answer from the P4s”",
+    "b": 1
    }
   ],
   "old": 123
@@ -273,6 +279,12 @@
    },
    {
     "s": "Encourage specific, realistic commitments rather than vague statements."
+   },
+   {
+    "s": "“Something they can apply” means two things: <b>what</b> are they going to do, and <b>when</b> are they going to do it?"
+   },
+   {
+    "s": "Go deeper with <b>how</b> they will do it, or frame it as a SMART goal: specific, measurable, achievable, relevant and time-based."
    }
   ],
   "old": 125
